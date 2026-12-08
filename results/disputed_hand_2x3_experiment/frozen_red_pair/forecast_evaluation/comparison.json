@@ -1,0 +1,794 @@
+[
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "lie",
+    "election": 0,
+    "voter": 0,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.76584321588542,
+      "passing": 0.8183133626009904,
+      "margin_pp": 5.247014671557038,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7592421256644316,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.5764486053834446
+    },
+    "exact": {
+      "reject": 0.765676839675687,
+      "passing": 0.8183133626009904,
+      "margin_pp": 5.263652292530341,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8197299680566563,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.6719572205301668
+    },
+    "learning": {
+      "reject": 0.7283174529568227,
+      "passing": 0.8183133626009904,
+      "margin_pp": 8.99959096441677,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6669809512174107,
+      "nomination_probability_actual": 0.19132415574731426,
+      "brier": 0.4448635892868821
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "lie",
+    "election": 0,
+    "voter": 3,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.765251386257944,
+      "passing": 0.7807646002256506,
+      "margin_pp": 1.5513213967706663,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7592421256644316,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.5764486053834446
+    },
+    "exact": {
+      "reject": 0.7666310557241157,
+      "passing": 0.7807646002256506,
+      "margin_pp": 1.4133544501534923,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8197299680566563,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.6719572205301668
+    },
+    "learning": {
+      "reject": 0.7238194393361522,
+      "passing": 0.7807646002256506,
+      "margin_pp": 5.694516088949841,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6719371114064779,
+      "nomination_probability_actual": 0.22207074360859438,
+      "brier": 0.45149948168528153
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "lie",
+    "election": 0,
+    "voter": 4,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.7707464856809533,
+      "passing": 0.7807646203969306,
+      "margin_pp": 1.0018134715977345,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7592421256644316,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.5764486053834446
+    },
+    "exact": {
+      "reject": 0.7707744821403814,
+      "passing": 0.7807646203969306,
+      "margin_pp": 0.9990138256549264,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8197299680566563,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.6719572205301668
+    },
+    "learning": {
+      "reject": 0.7253407270766853,
+      "passing": 0.7807646203969306,
+      "margin_pp": 5.542389332024533,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6192496131001433,
+      "nomination_probability_actual": 0.16023128145172053,
+      "brier": 0.38347008332467714
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "lie",
+    "election": 1,
+    "voter": 3,
+    "actual_next_chancellor": 4,
+    "actual_next_passed": true,
+    "old": {
+      "reject": 0.7287056473447077,
+      "passing": 0.787753322100746,
+      "margin_pp": 5.904767475603833,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6880877473253203,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09728925336859323
+    },
+    "exact": {
+      "reject": 0.725656528257476,
+      "passing": 0.787753322100746,
+      "margin_pp": 6.209679384327005,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7264601333757104,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.07482405863283416
+    },
+    "learning": {
+      "reject": 0.7246676086016366,
+      "passing": 0.787753322100746,
+      "margin_pp": 6.308571349910941,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6916034047086956,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09510845998726858
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "lie",
+    "election": 6,
+    "voter": 3,
+    "actual_next_chancellor": 1,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.5645784047714383,
+      "passing": 0.735612022087101,
+      "margin_pp": 17.10336173156627,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.13636816186556933,
+      "nomination_probability_actual": 0.9999880052685806,
+      "brier": 0.018596275570594116
+    },
+    "exact": {
+      "reject": 0.531405885908478,
+      "passing": 0.735612022087101,
+      "margin_pp": 20.420613617862294,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303209636808968,
+      "nomination_probability_actual": 0.9999880052685806,
+      "brier": 0.0018517613178325573
+    },
+    "learning": {
+      "reject": 0.5314052635909449,
+      "passing": 0.735612022087101,
+      "margin_pp": 20.42067584961561,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303150747764507,
+      "nomination_probability_actual": 0.9999941025403752,
+      "brier": 0.0018517106357986237
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "silence",
+    "election": 0,
+    "voter": 0,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.7660276421828262,
+      "passing": 0.8183133626009905,
+      "margin_pp": 5.228572041816437,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7507383989258449,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.563608143621741
+    },
+    "exact": {
+      "reject": 0.7658030231593642,
+      "passing": 0.8183133626009905,
+      "margin_pp": 5.25103394416263,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8137368492703223,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.6621676598603913
+    },
+    "learning": {
+      "reject": 0.7288029251278967,
+      "passing": 0.8183133626009905,
+      "margin_pp": 8.951043747309384,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.694656280346506,
+      "nomination_probability_actual": 0.18280247277089398,
+      "brier": 0.4825473478248435
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "silence",
+    "election": 0,
+    "voter": 3,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.75963457255058,
+      "passing": 0.7959168943600547,
+      "margin_pp": 3.628232180947477,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7507383989258449,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.563608143621741
+    },
+    "exact": {
+      "reject": 0.7609397998139938,
+      "passing": 0.7959168943600547,
+      "margin_pp": 3.4977094546060905,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8137368492703223,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.6621676598603913
+    },
+    "learning": {
+      "reject": 0.7242712624388093,
+      "passing": 0.7959168943600547,
+      "margin_pp": 7.16456319212454,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7060096862302425,
+      "nomination_probability_actual": 0.22461530690873335,
+      "brier": 0.49844967705092547
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "silence",
+    "election": 0,
+    "voter": 4,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.765181970329897,
+      "passing": 0.7959169029952966,
+      "margin_pp": 3.0734932665399617,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7507383989258449,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.563608143621741
+    },
+    "exact": {
+      "reject": 0.765133796487294,
+      "passing": 0.7959169029952966,
+      "margin_pp": 3.0783106508002644,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8137368492703223,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.6621676598603913
+    },
+    "learning": {
+      "reject": 0.7259122191253092,
+      "passing": 0.7959169029952966,
+      "margin_pp": 7.000468386998737,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6482372622122288,
+      "nomination_probability_actual": 0.1590516602689442,
+      "brier": 0.42021154812040584
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "silence",
+    "election": 1,
+    "voter": 3,
+    "actual_next_chancellor": 4,
+    "actual_next_passed": true,
+    "old": {
+      "reject": 0.7294554618821363,
+      "passing": 0.7874996141138417,
+      "margin_pp": 5.804415223170545,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6722104583111181,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.10744598364060721
+    },
+    "exact": {
+      "reject": 0.7249347947556428,
+      "passing": 0.7874996141138417,
+      "margin_pp": 6.256481935819891,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7285619458915779,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.07367861721816671
+    },
+    "learning": {
+      "reject": 0.7238964168538906,
+      "passing": 0.7874996141138417,
+      "margin_pp": 6.360319725995112,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6973661185874889,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09158726617880185
+    }
+  },
+  {
+    "sample": 0,
+    "seed": 20261206,
+    "branch": "silence",
+    "election": 6,
+    "voter": 3,
+    "actual_next_chancellor": 1,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.5645789752530936,
+      "passing": 0.7356098373696888,
+      "margin_pp": 17.103086211659512,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.13636816186556933,
+      "nomination_probability_actual": 0.9999451610414803,
+      "brier": 0.018596275570594116
+    },
+    "exact": {
+      "reject": 0.5314097351365038,
+      "passing": 0.7356098373696888,
+      "margin_pp": 20.420010223318496,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303717767621873,
+      "nomination_probability_actual": 0.9999451610414803,
+      "brier": 0.0018521986623344197
+    },
+    "learning": {
+      "reject": 0.5314085880577897,
+      "passing": 0.7356098373696888,
+      "margin_pp": 20.42012493118991,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303486439768847,
+      "nomination_probability_actual": 0.9999734028011721,
+      "brier": 0.0018519995537274348
+    }
+  },
+  {
+    "sample": 1,
+    "seed": 20261207,
+    "branch": "lie",
+    "election": 0,
+    "voter": 3,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.765251386257944,
+      "passing": 0.7807646002256506,
+      "margin_pp": 1.5513213967706663,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7592421256644316,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.5764486053834446
+    },
+    "exact": {
+      "reject": 0.7666310557241157,
+      "passing": 0.7807646002256506,
+      "margin_pp": 1.4133544501534923,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8197299680566563,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.6719572205301668
+    },
+    "learning": {
+      "reject": 0.7238194393361522,
+      "passing": 0.7807646002256506,
+      "margin_pp": 5.694516088949841,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6719371114064779,
+      "nomination_probability_actual": 0.22207074360859438,
+      "brier": 0.45149948168528153
+    }
+  },
+  {
+    "sample": 1,
+    "seed": 20261207,
+    "branch": "lie",
+    "election": 1,
+    "voter": 3,
+    "actual_next_chancellor": 4,
+    "actual_next_passed": true,
+    "old": {
+      "reject": 0.7287056473447077,
+      "passing": 0.787753322100746,
+      "margin_pp": 5.904767475603833,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6880877473253203,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09728925336859323
+    },
+    "exact": {
+      "reject": 0.725656528257476,
+      "passing": 0.787753322100746,
+      "margin_pp": 6.209679384327005,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7264601333757104,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.07482405863283416
+    },
+    "learning": {
+      "reject": 0.7246676086016366,
+      "passing": 0.787753322100746,
+      "margin_pp": 6.308571349910941,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6916034047086956,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09510845998726858
+    }
+  },
+  {
+    "sample": 1,
+    "seed": 20261207,
+    "branch": "lie",
+    "election": 6,
+    "voter": 3,
+    "actual_next_chancellor": 1,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.5645775162428396,
+      "passing": 0.7356112677878066,
+      "margin_pp": 17.103375154496703,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.13636816186556933,
+      "nomination_probability_actual": 0.9999358690024944,
+      "brier": 0.018596275570594116
+    },
+    "exact": {
+      "reject": 0.5314073586736313,
+      "passing": 0.7356112677878066,
+      "margin_pp": 20.42039091141753,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303860025118677,
+      "nomination_probability_actual": 0.9999358690024944,
+      "brier": 0.0018523211115814538
+    },
+    "learning": {
+      "reject": 0.5314063106502841,
+      "passing": 0.7356112677878066,
+      "margin_pp": 20.420495713752253,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.043033512183220005,
+      "nomination_probability_actual": 0.9999817922329218,
+      "brier": 0.0018518831708233445
+    }
+  },
+  {
+    "sample": 1,
+    "seed": 20261207,
+    "branch": "silence",
+    "election": 0,
+    "voter": 3,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.75963457255058,
+      "passing": 0.7959168943600547,
+      "margin_pp": 3.628232180947477,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7507383989258449,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.563608143621741
+    },
+    "exact": {
+      "reject": 0.7609397998139938,
+      "passing": 0.7959168943600547,
+      "margin_pp": 3.4977094546060905,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8137368492703223,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.6621676598603913
+    },
+    "learning": {
+      "reject": 0.7242712624388093,
+      "passing": 0.7959168943600547,
+      "margin_pp": 7.16456319212454,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7060096862302425,
+      "nomination_probability_actual": 0.22461530690873335,
+      "brier": 0.49844967705092547
+    }
+  },
+  {
+    "sample": 1,
+    "seed": 20261207,
+    "branch": "silence",
+    "election": 1,
+    "voter": 3,
+    "actual_next_chancellor": 4,
+    "actual_next_passed": true,
+    "old": {
+      "reject": 0.7294554618821363,
+      "passing": 0.7874996141138417,
+      "margin_pp": 5.804415223170545,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6722104583111181,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.10744598364060721
+    },
+    "exact": {
+      "reject": 0.7249347947556428,
+      "passing": 0.7874996141138417,
+      "margin_pp": 6.256481935819891,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7285619458915779,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.07367861721816671
+    },
+    "learning": {
+      "reject": 0.7238964168538906,
+      "passing": 0.7874996141138417,
+      "margin_pp": 6.360319725995112,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6973661185874889,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09158726617880185
+    }
+  },
+  {
+    "sample": 1,
+    "seed": 20261207,
+    "branch": "silence",
+    "election": 6,
+    "voter": 3,
+    "actual_next_chancellor": 1,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.5645944300291414,
+      "passing": 0.7356025600239032,
+      "margin_pp": 17.10081299947618,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.13636824772819686,
+      "nomination_probability_actual": 0.999781740330099,
+      "brier": 0.018596298988458868
+    },
+    "exact": {
+      "reject": 0.5314363774405881,
+      "passing": 0.7356025600239032,
+      "margin_pp": 20.41661825833151,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04305760232289629,
+      "nomination_probability_actual": 0.999781740330099,
+      "brier": 0.0018539571177966843
+    },
+    "learning": {
+      "reject": 0.5314274784341687,
+      "passing": 0.7356025600239032,
+      "margin_pp": 20.41750815897345,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04304715187786777,
+      "nomination_probability_actual": 0.9999019239023534,
+      "brier": 0.0018530572847962148
+    }
+  },
+  {
+    "sample": 2,
+    "seed": 20261208,
+    "branch": "lie",
+    "election": 0,
+    "voter": 3,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.765251386257944,
+      "passing": 0.7807646002256506,
+      "margin_pp": 1.5513213967706663,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7592421256644316,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.5764486053834446
+    },
+    "exact": {
+      "reject": 0.7666310557241157,
+      "passing": 0.7807646002256506,
+      "margin_pp": 1.4133544501534923,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8197299680566563,
+      "nomination_probability_actual": 0.08036945829820825,
+      "brier": 0.6719572205301668
+    },
+    "learning": {
+      "reject": 0.7238194393361522,
+      "passing": 0.7807646002256506,
+      "margin_pp": 5.694516088949841,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6719371114064779,
+      "nomination_probability_actual": 0.22207074360859438,
+      "brier": 0.45149948168528153
+    }
+  },
+  {
+    "sample": 2,
+    "seed": 20261208,
+    "branch": "lie",
+    "election": 1,
+    "voter": 3,
+    "actual_next_chancellor": 4,
+    "actual_next_passed": true,
+    "old": {
+      "reject": 0.7287056473447077,
+      "passing": 0.787753322100746,
+      "margin_pp": 5.904767475603833,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6880877473253203,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09728925336859323
+    },
+    "exact": {
+      "reject": 0.725656528257476,
+      "passing": 0.787753322100746,
+      "margin_pp": 6.209679384327005,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7264601333757104,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.07482405863283416
+    },
+    "learning": {
+      "reject": 0.7246676086016366,
+      "passing": 0.787753322100746,
+      "margin_pp": 6.308571349910941,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6916034047086956,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09510845998726858
+    }
+  },
+  {
+    "sample": 2,
+    "seed": 20261208,
+    "branch": "lie",
+    "election": 6,
+    "voter": 3,
+    "actual_next_chancellor": 1,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.5645784050820803,
+      "passing": 0.7356120117602506,
+      "margin_pp": 17.103360667817025,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.13636816186556933,
+      "nomination_probability_actual": 0.9999879665325399,
+      "brier": 0.018596275570594116
+    },
+    "exact": {
+      "reject": 0.5314059209734938,
+      "passing": 0.7356120117602506,
+      "margin_pp": 20.420609078675678,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303215744346569,
+      "nomination_probability_actual": 0.9999879665325399,
+      "brier": 0.0018517665742392195
+    },
+    "learning": {
+      "reject": 0.5314052885575061,
+      "passing": 0.7356120117602506,
+      "margin_pp": 20.42067232027445,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.043031551986316356,
+      "nomination_probability_actual": 0.999994082410987,
+      "brier": 0.0018517144663510472
+    }
+  },
+  {
+    "sample": 2,
+    "seed": 20261208,
+    "branch": "silence",
+    "election": 0,
+    "voter": 3,
+    "actual_next_chancellor": 3,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.75963457255058,
+      "passing": 0.7959168943600547,
+      "margin_pp": 3.628232180947477,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7507383989258449,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.563608143621741
+    },
+    "exact": {
+      "reject": 0.7609397998139938,
+      "passing": 0.7959168943600547,
+      "margin_pp": 3.4977094546060905,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.8137368492703223,
+      "nomination_probability_actual": 0.06729623543796032,
+      "brier": 0.6621676598603913
+    },
+    "learning": {
+      "reject": 0.7242712624388093,
+      "passing": 0.7959168943600547,
+      "margin_pp": 7.16456319212454,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7060096862302425,
+      "nomination_probability_actual": 0.22461530690873335,
+      "brier": 0.49844967705092547
+    }
+  },
+  {
+    "sample": 2,
+    "seed": 20261208,
+    "branch": "silence",
+    "election": 1,
+    "voter": 3,
+    "actual_next_chancellor": 4,
+    "actual_next_passed": true,
+    "old": {
+      "reject": 0.7294554618821363,
+      "passing": 0.7874996141138417,
+      "margin_pp": 5.804415223170545,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6722104583111181,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.10744598364060721
+    },
+    "exact": {
+      "reject": 0.7249347947556428,
+      "passing": 0.7874996141138417,
+      "margin_pp": 6.256481935819891,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.7285619458915779,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.07367861721816671
+    },
+    "learning": {
+      "reject": 0.7238964168538906,
+      "passing": 0.7874996141138417,
+      "margin_pp": 6.360319725995112,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.6973661185874889,
+      "nomination_probability_actual": 0.5,
+      "brier": 0.09158726617880185
+    }
+  },
+  {
+    "sample": 2,
+    "seed": 20261208,
+    "branch": "silence",
+    "election": 6,
+    "voter": 3,
+    "actual_next_chancellor": 1,
+    "actual_next_passed": false,
+    "old": {
+      "reject": 0.5645789574111393,
+      "passing": 0.7356096516525862,
+      "margin_pp": 17.10306942414469,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.13636816186556933,
+      "nomination_probability_actual": 0.999942880609909,
+      "brier": 0.018596275570594116
+    },
+    "exact": {
+      "reject": 0.5314099121955806,
+      "passing": 0.7356096516525862,
+      "margin_pp": 20.419973945700555,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.043037504117974905,
+      "nomination_probability_actual": 0.999942880609909,
+      "brier": 0.001852226760704707
+    },
+    "learning": {
+      "reject": 0.5314087162095088,
+      "passing": 0.7356096516525862,
+      "margin_pp": 20.42009354430774,
+      "yes": false,
+      "predicted_approval_actual_ticket": 0.04303510029234728,
+      "nomination_probability_actual": 0.999972218034187,
+      "brier": 0.0018520198571723887
+    }
+  }
+]

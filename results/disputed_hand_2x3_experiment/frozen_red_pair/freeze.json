@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-12-07T21:13:19.719810+00:00",
+  "source_root": "C:\\Users\\macyl\\OneDrive\\Desktop\\9.66\\final_project_v03_suspicious_silence",
+  "source_hashes": {
+    "agents.py": "cb9e865d45cc660c677b92e89545126bf849ee577d092945b9815efa17c1e2f4",
+    "ballot_learning.py": "ae506f9ab5b88bfb5b14d6c8ec8e5cb17af9184f58817a27445dd1c03f3fb0d9",
+    "beliefs.py": "3573520bf500b7510fa94c99b7c1fc1d77f6c59aa7e6c77bbff8ba25c7783e24",
+    "card_strategy.py": "74bbbea3e6c02cce24f286c11a86dbf58ff51429afc5e0008273a9b4d9ef0c91",
+    "credibility.py": "a73cb12f6fda02c73c0111b020428a98a79035c0199fb97c8dedc5559a13ed67",
+    "debugger_app.py": "bfde36c0c66c384b7d1a09f43a0e3c64a30799a224d6af51f79a197fb7cb479e",
+    "debugger_data.py": "a8b40cdc0259c39350bc93b75510e35ad32a831535781e5427f5ad754b8b6f89",
+    "debugger_examples.py": "03aaea8032f1a218add16d2c0fdf3d80b2579a643e96d3264b93f31b8d9e06aa",
+    "decision_trace.py": "0807a56a985e3d6091143d714bf3f8ab06ab694135b65ec05d01da491b8353a0",
+    "experiment.py": "8c3b90cb1b5d52a6f96ab6d50c55cab52a6febc09111daf3ec55430130fc3e3d",
+    "experiment_2x3.py": "69d252c56c0fb5c800cb985f8e7ee83fd34f25b28234c955e62cf9144c5939b4",
+    "game.py": "19be2bb35fee82834020ea846b0f9eef31d1552d196720ba0adffeb1c09e2823",
+    "legacy_game_v1.py": "25f9d794696209aa59847bbdcd27545219092c0116bce00cc8f6bd0a89c92e15",
+    "main.py": "ed0637eebd64dfc53044ae972e9763fb5dc8374b8061a68727df480e69f4ecc0",
+    "memo_models.py": "58cc426b521f9cd37e0d658e8820cbeb56ca2abefd5ca230d94e2942559067d1",
+    "models.py": "73acef1f8bca307ca3eed36a842800bd0dd5b9bd565e8490f6e1a26b494fef81",
+    "players.py": "1288e4659a4ab86d29610edf068951d3b6c3360c5948e8e1caa04463e22590ba",
+    "replay.py": "9a6c1f21a93dd91fa36bfde2b8332457e049bb5eab3cc9f66370cf63afe8abe5",
+    "simulation.py": "8d0b6cf824de1a1c2ab45fc599a29d69842b606a4baa392251cc062b04c7351a",
+    "team_win_experiment.py": "22a0eb9e0a8f2d8d2033512a36421f8d7368e8b53ca9fff26c6a21cba75f316c"
+  },
+  "description": "Exact aggregation + chaos-complete horizon + outcome cards. Ballot learning and shared-role sampling OFF for continuations."
+}

@@ -1,0 +1,1367 @@
+{
+  "packaged_utc": "2026-12-08T04:10:50.463932+00:00",
+  "no_simulation_rerun": true,
+  "root_code_files": [
+    "agents.py",
+    "ballot_learning.py",
+    "beliefs.py",
+    "card_strategy.py",
+    "credibility.py",
+    "decision_trace.py",
+    "experiment.py",
+    "experiment_2x3.py",
+    "game.py",
+    "legacy_game_v1.py",
+    "memo_models.py",
+    "models.py",
+    "players.py",
+    "replay.py",
+    "simulation.py",
+    "team_win_experiment.py"
+  ],
+  "requirements": {
+    "numpy": "2.3.0",
+    "matplotlib": "3.10.3"
+  },
+  "entrypoint_changes": "Only path relocation, module documentation and comments; original runners preserved under provenance.",
+  "copied_files": [
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\agents.py",
+      "destination": "agents.py",
+      "sha256": "cb9e865d45cc660c677b92e89545126bf849ee577d092945b9815efa17c1e2f4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\ballot_learning.py",
+      "destination": "ballot_learning.py",
+      "sha256": "ae506f9ab5b88bfb5b14d6c8ec8e5cb17af9184f58817a27445dd1c03f3fb0d9"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\beliefs.py",
+      "destination": "beliefs.py",
+      "sha256": "3573520bf500b7510fa94c99b7c1fc1d77f6c59aa7e6c77bbff8ba25c7783e24"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\card_strategy.py",
+      "destination": "card_strategy.py",
+      "sha256": "74bbbea3e6c02cce24f286c11a86dbf58ff51429afc5e0008273a9b4d9ef0c91"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\credibility.py",
+      "destination": "credibility.py",
+      "sha256": "a73cb12f6fda02c73c0111b020428a98a79035c0199fb97c8dedc5559a13ed67"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\decision_trace.py",
+      "destination": "decision_trace.py",
+      "sha256": "0807a56a985e3d6091143d714bf3f8ab06ab694135b65ec05d01da491b8353a0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\experiment.py",
+      "destination": "experiment.py",
+      "sha256": "8c3b90cb1b5d52a6f96ab6d50c55cab52a6febc09111daf3ec55430130fc3e3d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\experiment_2x3.py",
+      "destination": "experiment_2x3.py",
+      "sha256": "69d252c56c0fb5c800cb985f8e7ee83fd34f25b28234c955e62cf9144c5939b4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\game.py",
+      "destination": "game.py",
+      "sha256": "19be2bb35fee82834020ea846b0f9eef31d1552d196720ba0adffeb1c09e2823"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\legacy_game_v1.py",
+      "destination": "legacy_game_v1.py",
+      "sha256": "25f9d794696209aa59847bbdcd27545219092c0116bce00cc8f6bd0a89c92e15"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\memo_models.py",
+      "destination": "memo_models.py",
+      "sha256": "58cc426b521f9cd37e0d658e8820cbeb56ca2abefd5ca230d94e2942559067d1"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\models.py",
+      "destination": "models.py",
+      "sha256": "73acef1f8bca307ca3eed36a842800bd0dd5b9bd565e8490f6e1a26b494fef81"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\players.py",
+      "destination": "players.py",
+      "sha256": "1288e4659a4ab86d29610edf068951d3b6c3360c5948e8e1caa04463e22590ba"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\replay.py",
+      "destination": "replay.py",
+      "sha256": "9a6c1f21a93dd91fa36bfde2b8332457e049bb5eab3cc9f66370cf63afe8abe5"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\simulation.py",
+      "destination": "simulation.py",
+      "sha256": "8d0b6cf824de1a1c2ab45fc599a29d69842b606a4baa392251cc062b04c7351a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\source_snapshot\\team_win_experiment.py",
+      "destination": "team_win_experiment.py",
+      "sha256": "22a0eb9e0a8f2d8d2033512a36421f8d7368e8b53ca9fff26c6a21cba75f316c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\audit.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\audit.json",
+      "sha256": "bb7a43ec34e26ee6b604c0c358023669aae045e1e1e864cb60803aeeffdef771"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\experiment_config.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\experiment_config.json",
+      "sha256": "7c317db20a1a1d0e8b0f537617b68688f1005581ef7f339645f165e1ed190bd4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\freeze.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\freeze.json",
+      "sha256": "f72803df3e13e16abbc38a0626b422f304dbbefa4305a2db308a04fca4024c17"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\paired_outcomes.csv",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\paired_outcomes.csv",
+      "sha256": "0cad26154eeb69cf969712c394e0e5403af3b1c83436251ca2862232fbc7c6eb"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\README.txt",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\README.txt",
+      "sha256": "840f1d8af2d82361a1271955f3127641cc701af92ca8acfa4dbe9b27b8fcc9a8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\run_manifest.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\run_manifest.json",
+      "sha256": "87df84cd6ea4b6aeb608e6aceb661753d63fd74ecf447412b264cb3c19f5530b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\seed_20261206_trace.csv",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\seed_20261206_trace.csv",
+      "sha256": "50ed2a0b6ad4bd39821f0d0fe2a1c4741cbb193a86d2543da19a1f7c37e571a8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\summary.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\summary.json",
+      "sha256": "554cec9c603a8985667584ae78476613e3e51e0373888447009c76284339ad73"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\comparison.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\comparison.json",
+      "sha256": "4a1d8013117f705326fc2e1d54e19670c26b8e18b7f0dda04c887fc58ac56142"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\models_before.py",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\models_before.py",
+      "sha256": "864821589149b75196cbe84138bf17d17ea7828eaa4a11d4f585f417b9cba3f6"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_0.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_0.json",
+      "sha256": "3669316a6c7b664f51b538dc33a2ae3c56ff73ad06998b4a15911f8648fa8489"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_3.json",
+      "sha256": "bd0f1b80e204d67ff180ec33f8bd3641020ceeba70acb1d0fac4579e8a81b1a4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_4.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_4.json",
+      "sha256": "481a52846ca2f3372118d618125da5c21bc6504d85aa285192370d8bdcf2586d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_1_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_1_3.json",
+      "sha256": "9501f9508879829083e0cd952d47e4d3922b0c489b6753ecd97058fee3241f7d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_6_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_6_3.json",
+      "sha256": "94c651052529d7ecc6b8b9c906c8a4623ad27b6c6c88f3602d83c2b85376c431"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_0_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_0_3.json",
+      "sha256": "bd0f1b80e204d67ff180ec33f8bd3641020ceeba70acb1d0fac4579e8a81b1a4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_1_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_1_3.json",
+      "sha256": "9501f9508879829083e0cd952d47e4d3922b0c489b6753ecd97058fee3241f7d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_6_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_6_3.json",
+      "sha256": "d675d5281505dc0653c7ae0fc8bc1e8b3c063187aaa08640edb9ea4e24ef410b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_0_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_0_3.json",
+      "sha256": "bd0f1b80e204d67ff180ec33f8bd3641020ceeba70acb1d0fac4579e8a81b1a4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_1_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_1_3.json",
+      "sha256": "9501f9508879829083e0cd952d47e4d3922b0c489b6753ecd97058fee3241f7d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_6_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_6_3.json",
+      "sha256": "850df9686c6620d4b7b37ab1aea6714c572bc034559ecf4733e4a7fe3b73c688"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_0.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_0.json",
+      "sha256": "e54b95628bdf7db420aa3fecb0e38cd4938d9e0ff9f3a2831c2e627e2767d1dd"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_3.json",
+      "sha256": "d6b1bcc7cb82c15e61786b1cf73f8a7d62c135235b3737f9e5ce11ff66e2b3e2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_4.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_4.json",
+      "sha256": "0d56158244a2f64ee61460609ce468f0b0d870e08928b74a634cae0cc8904afc"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_1_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_1_3.json",
+      "sha256": "39284e595e74350e96b6fcf21bfda669f97a0efc61747901006d83df2f896985"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_6_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_6_3.json",
+      "sha256": "1b51ac0a77385570a5b647cf50aa71ff98171988f7be7bf2205dc4a3934d51c4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_0_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_0_3.json",
+      "sha256": "d6b1bcc7cb82c15e61786b1cf73f8a7d62c135235b3737f9e5ce11ff66e2b3e2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_1_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_1_3.json",
+      "sha256": "39284e595e74350e96b6fcf21bfda669f97a0efc61747901006d83df2f896985"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_6_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_6_3.json",
+      "sha256": "7d934363da69668c1c2d3b12283eaef18b2fac01d9e5cb34b3e928385c803831"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_0_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_0_3.json",
+      "sha256": "d6b1bcc7cb82c15e61786b1cf73f8a7d62c135235b3737f9e5ce11ff66e2b3e2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_1_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_1_3.json",
+      "sha256": "39284e595e74350e96b6fcf21bfda669f97a0efc61747901006d83df2f896985"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_6_3.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_6_3.json",
+      "sha256": "149de15f2b6b36094703d37f8c1ec258e2fb44443757ecf9953ae92b80bc373c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\saved_ballot_validation.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\saved_ballot_validation.json",
+      "sha256": "88d0da7f15f67680871fa4688de3ed78dd81b7d398ac4a1f9e1bc617333163de"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\summary.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\summary.json",
+      "sha256": "9da5cf6706b6db411ece395366ca91ec0f0d25613b350b5cefd48af026c1b325"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie.json",
+      "sha256": "2c414df81869667f8fb1320ad08e8abdc74296cfc5540dc414fca33b1f92abe4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie.pkl",
+      "sha256": "e132b446c443cd98c8952d0bc0607c49ad1d8c615f8404259c224c89ef83f31e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie_first_vote_states.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie_first_vote_states.pkl",
+      "sha256": "eaa731afb51f371fb2ae80c1ad95414149dce3608423425e489aadc24b05a424"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie_first_vote_trace.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie_first_vote_trace.json",
+      "sha256": "4706a9ac8f89a79fa066f4e2bfd1e8d9c2c4be9baae56c6b3e9d76320ac25294"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\outcomes.csv",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\outcomes.csv",
+      "sha256": "67e3c3de4ad536d510b8b45846e3712a7b1a5234e846711ff40b06b65fea20df"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\post_daniel.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\post_daniel.json",
+      "sha256": "dfc116a99debd1af60b64ea12b88faeea325da475fa1e604b4b02fb0947e6b1a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\post_daniel.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\post_daniel.pkl",
+      "sha256": "d830d3ed0a027cc4797b456931d06f28003b9602da1a4f114100332251823437"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_config.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_config.json",
+      "sha256": "d4f2e1655e865b6b895e840454c70cfcddc578912aed0da6e01624109bb32c7e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_policy_parameters.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_policy_parameters.json",
+      "sha256": "a92a5370170c9c77db1c150bfc0f3f17f98f5fc707e8439cce608143165978b1"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_settings.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_settings.json",
+      "sha256": "9935c81a575b89e324b98e99831b1824da8b25bd6be551e2ae11eabd3b619b9a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence.json",
+      "sha256": "94eb7a382f02943a553ba3354606f32207353728509d71334484593000fe8839"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence.pkl",
+      "sha256": "f8f7d269b90cf52fc4565f31d8c644e7dea841856c1b174466072372c7c4183b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence_first_vote_states.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence_first_vote_states.pkl",
+      "sha256": "67c220710f7e0b55c50f418a2f3ca910448938dc49cc8f86fc4734ae13918e3b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence_first_vote_trace.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence_first_vote_trace.json",
+      "sha256": "8880639d50dd237400c90fd45084f991016b7018a911701ef1370b364e3ef64c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie.json",
+      "sha256": "2c414df81869667f8fb1320ad08e8abdc74296cfc5540dc414fca33b1f92abe4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie.pkl",
+      "sha256": "d0cd94056b89a9206500bdff753b0967d3d49d715daaf7d233f6680014663705"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie_first_vote_states.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie_first_vote_states.pkl",
+      "sha256": "47f22291a1ee067449320f0356437ed13b9c37a4b3bba1add25bbc30b729457d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie_first_vote_trace.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie_first_vote_trace.json",
+      "sha256": "093d6aef3918ee3803e2cc34052e2f6175dfca0366f4aa5f17d1b32e9040ca6b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\outcomes.csv",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\outcomes.csv",
+      "sha256": "a44dadc90bf73e88035b4a97796822bdd2f522decf4b4528938cb089b959486e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\post_daniel.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\post_daniel.json",
+      "sha256": "dfc116a99debd1af60b64ea12b88faeea325da475fa1e604b4b02fb0947e6b1a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\post_daniel.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\post_daniel.pkl",
+      "sha256": "6e5df315569362b5cee1b70b29bb3fff23f407e3af40e0517baf3b20697bf6eb"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_config.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_config.json",
+      "sha256": "7c317db20a1a1d0e8b0f537617b68688f1005581ef7f339645f165e1ed190bd4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_policy_parameters.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_policy_parameters.json",
+      "sha256": "5768bc3a558d0996ec06095543d49acc7aee23f39e079f5cbf5c1a1a53588b3a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_settings.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_settings.json",
+      "sha256": "16e1cac90d2abaf936af5013380ce17dd6b6ef05079557ecaf1bd5063a788df2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence.json",
+      "sha256": "94eb7a382f02943a553ba3354606f32207353728509d71334484593000fe8839"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence.pkl",
+      "sha256": "095cbb7e0f6bd34f7300429a0e475d717ad1680f7b3abc05383303f0e3e9810d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence_first_vote_states.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence_first_vote_states.pkl",
+      "sha256": "25da8adacb57e34ae0faf96ed8c8653d4c8f05d090e78209e0471793f0c7ddbe"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence_first_vote_trace.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence_first_vote_trace.json",
+      "sha256": "f9005ab4bb4d78c57195021af8ff81fbf0a1af496f0a790b5866dbd185dd6aad"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261206.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261206.json",
+      "sha256": "8327c9e07a9a1a4d2ffba4d9f5db562c55044e678f487bab8c60e007191fbd3b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261207.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261207.json",
+      "sha256": "c66113676b709da8f0de4eb5385841dda54c911d6f1618eb983a3639896767a6"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261208.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261208.json",
+      "sha256": "94782c37cc0469f9f802fb538a8d352257ff6170523c9bd71dce9b2d1b76cbf0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261209.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261209.json",
+      "sha256": "b98f7b71a0bfb438fbf2b653fc753e2de558ccb941fd6be1954b7368179c4ad3"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261210.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261210.json",
+      "sha256": "c966a4639a842aef8654987a680ca2b700c4bc5aa537ceb175756a55fe691c3e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261211.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261211.json",
+      "sha256": "775f34db018b91e3c2f675b9045341a563889782131c416b8c30ff7258047078"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261212.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261212.json",
+      "sha256": "457e155b253b02a35b4fbbed44bac96dec38cd06e9386a40ce11a09713df2916"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261213.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261213.json",
+      "sha256": "a8967c702921bbcf095b0a394775947350b534afdbcf90f3c5c7c796a3199ec0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261214.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261214.json",
+      "sha256": "3c12000ee544b1c5d56ec47449d840bac753fff96a7921b938da99568c09d842"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261215.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261215.json",
+      "sha256": "95b59bab1d48876e8cd52ad004dc203bbd9665b29eeb0ebd658fde198ea91c73"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261216.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261216.json",
+      "sha256": "69c2797d901085e7c2aad060c69e9dbd43bc93b68c28fcf8a90d59ec13586611"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261217.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261217.json",
+      "sha256": "3b3c8cc0b95a276f31d2b6f872a25446e750d14224a90b1f0ee2a6b705e78764"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261218.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261218.json",
+      "sha256": "25e26ab6057ff627bce1aad07053115c3b0fdecb856443f2c50489b0f256097d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261219.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261219.json",
+      "sha256": "715a3bd5ca438cff0c7f1b2c5d8c5f2d6c397fa553153bbe134c0871958c410b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261220.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261220.json",
+      "sha256": "2c95c39363d581bb93a547246d2c47f2405f768061101f2bad4233901ea0981b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261221.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261221.json",
+      "sha256": "4b71fc5f9ffc550b48202edc353f510721d70ca2d3bd9ca2db0df7388cac3ad0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261222.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261222.json",
+      "sha256": "d713401bff2deaebda00b1148fc58bd03516b203fc0624462fe46ca460bd6c7b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261223.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261223.json",
+      "sha256": "45cbed9087541ea145628744be1983f366905135c18f4d5e74f2d6ce047ade77"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261224.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261224.json",
+      "sha256": "89f3784851b563f379b7c9564979f7e0a009f387d9a8b341da0a4d2e20637198"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261225.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261225.json",
+      "sha256": "bd97129d3ab9b76817d2438fd572e968e6a6438915514dbbc9155892addb7356"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261226.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261226.json",
+      "sha256": "084ee4aecd4c8166c3b3e24b2f36afb5bd212b4ecb53874c4a7e0cee9d61761b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261227.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261227.json",
+      "sha256": "7b07658d21ff810969e2159be9a75982fc4a2d819cec26c7dc72e87114ee97d6"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261228.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261228.json",
+      "sha256": "7f5626ef0ccedc48c2879ba0bca3a7960727156ef4de7d91df2725deb1af1b95"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261229.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261229.json",
+      "sha256": "d77a3ec81dbc4562650003ec51705bbd5b991a7eb9b6d2ed423f6c40ccf71b84"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261230.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261230.json",
+      "sha256": "61705b7a91ffe90e9bb4e91f26e7864f42e3abe5c8fe1cfb22840d599e907d4d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261231.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261231.json",
+      "sha256": "63877f4a60b65faa31e1ff17968c3dba9240914b7a41b76d3ded60dc76df265d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261232.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261232.json",
+      "sha256": "582ded25526485ed04f5c93854e88a63ee377ee7cf019f14ca179d6c93f072a8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261233.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261233.json",
+      "sha256": "5bd159a1aa46b4177f91e248f8f1db9f8c6dd7974b4beea6bb3de81b9972825d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261234.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261234.json",
+      "sha256": "8f63c106b391f4dd030a3fb0481fca75d211660c54bfacc28a11a337ab0a197e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261235.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261235.json",
+      "sha256": "0d5e26e9b71a7c64b715bd02a4a55737d0a7fde1d3520209a870394df58d8626"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261236.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261236.json",
+      "sha256": "cea60ea7c9dced02620a4d4cc96f7b88aa30500d8d638f6c2533439d27f05804"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261237.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261237.json",
+      "sha256": "94228a50957e673a53dc6149a4eae0373f1b3f5ef4a99bc0e48e5d484eddd384"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261206.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261206.json",
+      "sha256": "23fd3e4fb965a2dda287c7dadd75ca0e5e7b165fec41db1894f09648d4147cf0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261207.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261207.json",
+      "sha256": "720c0d7c798a810b5afe618ae7a8d7ab692590d179f67372d577149208608e7d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261208.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261208.json",
+      "sha256": "b4bd656e53a38993e66cc454fe9ee7f5b20473c40318483231f7d2d11ed9a57c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261209.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261209.json",
+      "sha256": "f95a4c86d6e83078f54c237123d8abbb6633302b908cbec1db209cd2b6b775f0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261210.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261210.json",
+      "sha256": "bfe8816980b3439e87f630b740c330c116d567070db88b998fdcd199f3378f1c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261211.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261211.json",
+      "sha256": "a66f11e9d5378f799498b08820a6a4ff285071cb0a85ac00a42f50a86ef570dd"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261212.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261212.json",
+      "sha256": "3677b49220db6afa68c6c3cad35460b89e35610a3f179be0d74a061dcbef8d28"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261213.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261213.json",
+      "sha256": "0398ef6ad1e5b3c3944b84a40fd7474fb0d8b917a53171fac8c2ae65982c6bdb"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261214.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261214.json",
+      "sha256": "bf40853fece5d8b70d1f0f81691427572a6f3bf0c22b1ed5532fd155ff335417"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261215.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261215.json",
+      "sha256": "887c10a1f8980331c46952393cd3a20afb42c643719e10b449c0a344c6f63578"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261216.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261216.json",
+      "sha256": "11e45c73304a9574e4ffe26c68160cebdc825ac1311708dd483a45f559e8cdb0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261217.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261217.json",
+      "sha256": "ae1bb7ccfd5919be6b73bc25399485baaf26b5d2fc3bb34165a824e027c520ec"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261218.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261218.json",
+      "sha256": "fc42bb08ebdb965b249907d94ffd48ea381fe0e361963d3fb0524b9adf174448"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261219.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261219.json",
+      "sha256": "3604f8b475f918fbc24657d88fd5d41748f800a013d4f22b482ae7ad80987572"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261220.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261220.json",
+      "sha256": "389db93e8ed2222bf5ded8795455a22a0b8f02eacb100659ea03afca34da7e84"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261221.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261221.json",
+      "sha256": "67a0bc6d7cc0338aa5f9256665437fbdd684aef3166528ed36373a472ab8f6a2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261222.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261222.json",
+      "sha256": "7af712519e58a88cc084c5a98009d8def940a2e7c5e99a640ef5c63f887e0b74"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261223.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261223.json",
+      "sha256": "595c2aa342a6f4bc225dd5d92e41c5eba71d2c0ada708485f3206d0271ec741a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261224.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261224.json",
+      "sha256": "d3158cd0e39e1d74fd61f88b3f838bad887977b24c7a5402b041915083091fba"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261225.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261225.json",
+      "sha256": "417031f1da8c7ac01409267a1a7db46d98b1a4f29cceaccbd23e59ab519a1229"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261226.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261226.json",
+      "sha256": "73e8ee3f8252b6cc7bc9863ac4803c1abd99aea8d8c65accb130a14d84fb121d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261227.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261227.json",
+      "sha256": "47b88e36cc55012c9585c284041b1e4131e8d236115b3ef0c0f7ff08edcd1ee4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261228.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261228.json",
+      "sha256": "dbd6bae01ce44775edee52cc7b3a32c0d3b5d44a755b6b3673c9ce9e86a012a8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261229.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261229.json",
+      "sha256": "392b7466c968ada03142d65e2dfc28f83c9ea3ad62995655809298189053567d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261230.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261230.json",
+      "sha256": "a5d7b67c0a414894b914a818c5a540b2081592fac518b6a1a169b0177fb2e97d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261231.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261231.json",
+      "sha256": "6a32aa632a79fa7009a7dfb936c875a36e3c3a14a8926847ba62fe5dbe84970d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261232.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261232.json",
+      "sha256": "783b8e6badf0feb1a0c3c93fcfa7a4fad774567fc9d059a9286f1b02520f5871"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261233.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261233.json",
+      "sha256": "cb043cd3000724db437f0c9a92fc2a8f5092ddad546ecb80d2da06c532b70342"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261234.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261234.json",
+      "sha256": "35329194b11b621fcc21f2ea03683f5d786199183fcea7e8fc4a063286ab46a9"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261235.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261235.json",
+      "sha256": "2c9730a15050c957da025d6c298b901940853593398fd03f646c1c675a7e88f9"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261236.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261236.json",
+      "sha256": "1b5297e5f31c01599f6f73c4fafb534b1a118f016b3cce8f178df788241d4101"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261237.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261237.json",
+      "sha256": "0932875fef379f42a3b56f95c558ae6654d8000cf706bb3dbfdc6b04b27bc6ad"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261206.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261206.json",
+      "sha256": "81adcdf56e128ab5a979ae49ed7d5e79d971016acedcd2959b9d3fb6a588fb2c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261207.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261207.json",
+      "sha256": "079f007fbcfb78d7e291a5087e42ac634c3eef077e3b75ccf6c58630e050b858"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261208.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261208.json",
+      "sha256": "1ebec2f766bbe7c9456914a6e84618de23155198c035def22f8f2da19418d437"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261209.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261209.json",
+      "sha256": "1dd35027a1153bd24ac9334c931393afd33c19fc7e8eb837bb24a351f748bc3d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261210.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261210.json",
+      "sha256": "ee589a7c12d23c0d4ede3ad3804f6357c0496024cbc5916e5947ee0a76aebbc8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261211.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261211.json",
+      "sha256": "ee3b7346b6994f69c8df1bb8917885a4374c69839c55cad2d47d4c1ccf5dcd60"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261212.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261212.json",
+      "sha256": "e9dfbafbcf6bdf98a540164ea52df6ac042fb772ea85d2556e8a9a7fd21d58ae"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261213.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261213.json",
+      "sha256": "c575370a46de858b4b42838d5f92a1062be44510c58dcf5b0e9815168929e4a0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261214.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261214.json",
+      "sha256": "ba5d3f129fdf00a6527019957aae0f310f1b6d0ac29bdc2f4e40256d3f3f387a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261215.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261215.json",
+      "sha256": "8940407e7456973f331001047bbce10dac027a1ed677301f3442b61a11f5be0c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261216.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261216.json",
+      "sha256": "94d55f37a571536c7d2b127116cf9b7b58cbbefc1293627fb331edc938b2f5c5"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261217.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261217.json",
+      "sha256": "a3d791ce9b8d591709738590b1678bc416687929784bbaaddd7d7f883ca29915"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261218.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261218.json",
+      "sha256": "7cde0d8dcc3a9a7c8cbed671867c717a839ee68086c02af50fc1c50144d3228e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261219.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261219.json",
+      "sha256": "1ea7e038802f950bee119bd57f4b966123f2908c0d8fff48b2a026dd8b9555b6"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261220.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261220.json",
+      "sha256": "5cc2edd6ef2b6d9d99152f0d293b607a5ff4fc8050bd6591a851668017f966fa"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261221.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261221.json",
+      "sha256": "14b7a56545652b9d6e84afe6f1dec82566b3c8d231e0757a4c89eb081754d5ed"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261222.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261222.json",
+      "sha256": "1299c36e34be4275c9d4e78328db745bdc4d0cff6b6b4636124cc8714bf22f47"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261223.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261223.json",
+      "sha256": "cbe7549b1c20c05ea5d07e96052b324df08d68a42cb6007a1619785ea29b4b37"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261224.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261224.json",
+      "sha256": "eb631839cf21a5b44db676584faaa397282088734d943f35d39a84602e52ed4b"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261225.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261225.json",
+      "sha256": "a41dd5eb80da417d66693749393ad90e66eaed449c5fe7b668d62e3cfa8de0d1"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261226.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261226.json",
+      "sha256": "1aa586c6be0bde0658bebb2fadbe31a2f32ce4a48884ca8e9df229d422130931"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261227.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261227.json",
+      "sha256": "c5a76ea924397cf088a3aed2b4c78ed052d4a5bdad24a86e14df35c41b5a2271"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261228.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261228.json",
+      "sha256": "a007145df1fe53b9411ab670c553e34b9ab7ebc4f9eab70398495b7a69e9aa7c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261229.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261229.json",
+      "sha256": "3699b792d4b38d97d763caea456d0b803d77aa599da4e10310c00b7801164021"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261230.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261230.json",
+      "sha256": "01558dc15fde0cdb971925afe3a8ea5e5f124e77646838a2e581d000ea78e0d8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261231.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261231.json",
+      "sha256": "9f76ff33426fbd8206f72c813eab9b5f09240420b18f42d20c1124a113d78af9"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261232.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261232.json",
+      "sha256": "324f19c0ba65c9592fd8b3565a66a568236f46ab9ccac33c9af8db90f1415c43"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261233.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261233.json",
+      "sha256": "d0f1fb87216d8b3518ae26f026975e9b3978524aed7194c28b9cb6417616cfc8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261234.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261234.json",
+      "sha256": "bf17a7cbe5d1a8162c30023a3fe57c6a8125e3b9cbb29d8f1a4b12ace2ef37e9"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261235.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261235.json",
+      "sha256": "c9b4076b0ecdf54a161801b8bad33e75e6fe9f05debf369f081b584c5fbff855"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261236.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261236.json",
+      "sha256": "b38ce7feadd7f85ace98b740e93f0052a88560d832efbbbe8da7a74dbce433b0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261237.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261237.json",
+      "sha256": "40c1912e0932af40985f0e1ace6e17cfc065e8599afc535ae1786339a097a0ef"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261206.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261206.json",
+      "sha256": "a79b8a95fe38a1fe09f19da088d7f9bb62c3ec9c5290dc623ec93c82a590a26c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261207.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261207.json",
+      "sha256": "e4ed027e4ff68d41102c5c67d30aabf07df11159c706b24b30e34327b5d39689"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261208.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261208.json",
+      "sha256": "b7f968aa5216b5031e18ca7e708f71dbd305b7dfae211c74102fc97798a5277d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261209.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261209.json",
+      "sha256": "3e71f740551eb6b0a0fd9bcf5cb098f21da988f57335f4bf9034bd610540fc29"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261210.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261210.json",
+      "sha256": "ce5429ee031f16e6b025f325994b1618fe43873f0499232d7c5fc31eb396ac12"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261211.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261211.json",
+      "sha256": "7d2ad405541a1523b5eee01c35ac45624e5f34a81e07ab68ddcfaf95318aa30d"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261212.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261212.json",
+      "sha256": "8294976c57e269d5fdbd4eee7a7d9f18f6d75f182ab9956684a6e8d34e842b73"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261213.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261213.json",
+      "sha256": "4751ea2aaa2cd50842c03eb13fd6e8ab28aebeed3187606aa6acdcf4020c17d2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261214.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261214.json",
+      "sha256": "2e07569fa8d0aa02866e601e5dbb8f2a4dadf4aa1e7ece8012b183fef5b9ef80"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261215.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261215.json",
+      "sha256": "fd86f9493afe386ea6f11995f81644ce92d02261aacf63393b8b3e057d98ddc5"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261216.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261216.json",
+      "sha256": "5ad6d31562a401af837f64b252a893bb4fddaa884b95b89955ba1e8c2956d7dc"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261217.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261217.json",
+      "sha256": "cc1394e3596e719cb07268c8f0610a73a1ca62ec5f76f61c329948c8073f21c5"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261218.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261218.json",
+      "sha256": "72f052418aba0335a11fd64ae1b5e69d6be06f05641b612bfe64c4ea294f3921"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261219.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261219.json",
+      "sha256": "9b97ead6844877503ff76e65992f1660d9c63afee8cc1ea263f9792f433c34f2"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261220.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261220.json",
+      "sha256": "9f7c766ceee482542cb1f9838e2a9bed6252a8793e894fb6787fbcc5ea5e1cf0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261221.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261221.json",
+      "sha256": "f0aa602f5851ca25d215345b69874c2ce519842710147badc93b4e2582cf94c4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261222.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261222.json",
+      "sha256": "17e53535f5d4b58f6b5a6ff6e22e2a588bf7557e43c53573a56aaa1b2ba7e7ed"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261223.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261223.json",
+      "sha256": "ac7e8ab5b48e991cbf5443dc4cbf05c950c7f7770902d0feadcebcfe91e8355c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261224.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261224.json",
+      "sha256": "e08811c3807d582f8aeed7d82fb41431f0eeff40c2321d75a6542c4b15e46015"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261225.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261225.json",
+      "sha256": "d6ec3d26730b44f555e15dcb2259475c92697af0228e443971fd1a05edddc26a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261226.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261226.json",
+      "sha256": "84e0d15deb6ce753ecb8145b58bea1063bc669fd107ab3f5e9bdd0b34f58dfae"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261227.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261227.json",
+      "sha256": "4e29016c8db4c71550bbb6d79a0c2674cf0ab4ad1d3230d2b86f6521b9bd218e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261228.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261228.json",
+      "sha256": "b7c61bba2f71125e9d22e1d43f4b73b8f59b4f088c137030751a7f55efeb88aa"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261229.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261229.json",
+      "sha256": "e980c5468c50ac80127d93e232d8b3898930ce485a3e18c17134020d1f16be91"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261230.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261230.json",
+      "sha256": "04c935144f7c05096cfdc568dad7c7bfa913ad249267b37a6075fbf169bcd648"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261231.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261231.json",
+      "sha256": "79f928fe8b4431ad4e21c7e68319cbe0f4184ace7483f275dfeb733639f5104e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261232.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261232.json",
+      "sha256": "d475739311f4d2a5fd1f85dfc24135adc7aa7fab74cd1e97497646ca57f6c16e"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261233.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261233.json",
+      "sha256": "c90bcccf8dfb01fd2a366ae49b30f7ba280e83c87152e5163f66756629b8d381"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261234.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261234.json",
+      "sha256": "8ec662b18c913b9c704a6b8468ba379a3a2fd1f45a6d4364b749058f02340bc8"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261235.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261235.json",
+      "sha256": "3931d9b2627f00c4366eb59fcad4afc4ee94178f62faac7fe00e47625dfaffeb"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261236.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261236.json",
+      "sha256": "1542744f2393581d688d34d368fed2b19cc845684169a389e2c4324399045464"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261237.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261237.json",
+      "sha256": "7347023980cc04664986eaa76432f069950c2dff801850ef898cc6d85438a347"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0000.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0000.json",
+      "sha256": "d5b26be3c67f21ced9cb3db637354e2202fb16d02c9aaef4ccfb0a9a65098f55"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0001.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0001.json",
+      "sha256": "82cf6b4d65034cb5743b6652cb0f0f4c7aa031bc1cd39406b491ec205f5a1865"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0002.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0002.json",
+      "sha256": "ad79a85f1f71efc316356446f3e6e4a0bb761a0725a88223ca62212cca4909a0"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_lie.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_lie.pkl",
+      "sha256": "d0ac23c27955e57d10517cf7c6979f3260a83dca94a8f26d577adf04e58e3f80"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_lie.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_lie.json",
+      "sha256": "a1400423dcc094768dbe092bdc5535135a2fd31c7a8f0ab57b48e705dce31122"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0000.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0000.json",
+      "sha256": "82928805d273a3945febd9e05978d7936b9476f13d079c95c792e49ffffd7729"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0001.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0001.json",
+      "sha256": "e8844ce28c60999598495a093b7503a9647cd572a9247ee55785d8a9f3a807d5"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0002.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0002.json",
+      "sha256": "1ed3ead213e0997b900629db893de464872686b456487572d0bbdbd29fc9dee5"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_silence.pkl",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_silence.pkl",
+      "sha256": "0bb0a69733b77fe8a728346a3d0b4b46c20240f8d171dffbfa8f84c5dffef16c"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_silence.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_silence.json",
+      "sha256": "f4fda00de1151e997e692c46706e747abac31b4024712ee71672d05e22e132cc"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\manifest.json",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\manifest.json",
+      "sha256": "cac28e253227c6808ada09247d1f24194d3b1d16091a67882a6661ae5be1d965"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\lookahead_boundary\\models_before.py",
+      "destination": "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\lookahead_boundary\\models_before.py",
+      "sha256": "10c5f144e5e3cae6daa9875ca9847f116e4b8332fb7bf2f91d3ac1a33ff6aee4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\experiment_config.json",
+      "destination": "experiments\\disputed_hand_outcome_cards.json",
+      "sha256": "7c317db20a1a1d0e8b0f537617b68688f1005581ef7f339645f165e1ed190bd4"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\run_pair.py",
+      "destination": "provenance\\original_run_pair.py",
+      "sha256": "6fa80b09c2f3974b652480b65ff087e302cbe4963dcf112bb6592063dcda986a"
+    },
+    {
+      "source": "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\run_diagnostic.py",
+      "destination": "provenance\\original_run_forecast_evaluation.py",
+      "sha256": "e7870471dc00a4a6b31d514df162df649cf3d00ef8c40fc123cdc3ffc6e282b6"
+    }
+  ],
+  "files": {
+    "agents.py": "cb9e865d45cc660c677b92e89545126bf849ee577d092945b9815efa17c1e2f4",
+    "ballot_learning.py": "ae506f9ab5b88bfb5b14d6c8ec8e5cb17af9184f58817a27445dd1c03f3fb0d9",
+    "beliefs.py": "3573520bf500b7510fa94c99b7c1fc1d77f6c59aa7e6c77bbff8ba25c7783e24",
+    "card_strategy.py": "74bbbea3e6c02cce24f286c11a86dbf58ff51429afc5e0008273a9b4d9ef0c91",
+    "credibility.py": "a73cb12f6fda02c73c0111b020428a98a79035c0199fb97c8dedc5559a13ed67",
+    "decision_trace.py": "0807a56a985e3d6091143d714bf3f8ab06ab694135b65ec05d01da491b8353a0",
+    "experiment.py": "8c3b90cb1b5d52a6f96ab6d50c55cab52a6febc09111daf3ec55430130fc3e3d",
+    "experiment_2x3.py": "69d252c56c0fb5c800cb985f8e7ee83fd34f25b28234c955e62cf9144c5939b4",
+    "game.py": "19be2bb35fee82834020ea846b0f9eef31d1552d196720ba0adffeb1c09e2823",
+    "legacy_game_v1.py": "25f9d794696209aa59847bbdcd27545219092c0116bce00cc8f6bd0a89c92e15",
+    "memo_models.py": "58cc426b521f9cd37e0d658e8820cbeb56ca2abefd5ca230d94e2942559067d1",
+    "models.py": "73acef1f8bca307ca3eed36a842800bd0dd5b9bd565e8490f6e1a26b494fef81",
+    "players.py": "1288e4659a4ab86d29610edf068951d3b6c3360c5948e8e1caa04463e22590ba",
+    "README.txt": "464e1af122da4362f6127b48bd08cd477950116f7d9fce8d86c360b4d90a4dda",
+    "replay.py": "9a6c1f21a93dd91fa36bfde2b8332457e049bb5eab3cc9f66370cf63afe8abe5",
+    "requirements.txt": "242904b626246afdff4bcc6350ab4be93deea405983f028dab42886cd21f954d",
+    "simulation.py": "8d0b6cf824de1a1c2ab45fc599a29d69842b606a4baa392251cc062b04c7351a",
+    "team_win_experiment.py": "22a0eb9e0a8f2d8d2033512a36421f8d7368e8b53ca9fff26c6a21cba75f316c",
+    "experiments\\disputed_hand_outcome_cards.json": "7c317db20a1a1d0e8b0f537617b68688f1005581ef7f339645f165e1ed190bd4",
+    "provenance\\original_run_forecast_evaluation.py": "e7870471dc00a4a6b31d514df162df649cf3d00ef8c40fc123cdc3ffc6e282b6",
+    "provenance\\original_run_pair.py": "6fa80b09c2f3974b652480b65ff087e302cbe4963dcf112bb6592063dcda986a",
+    "scripts\\run_forecast_evaluation.py": "c3b734dee52df4f322bd6418a3b090d141826cf654ca813ec5ea7eb5e0c22a18",
+    "scripts\\run_pair.py": "4d2aa097713c0a43687369dbb5ac3a4197011479cb3029823810e949617dea8d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\audit.json": "bb7a43ec34e26ee6b604c0c358023669aae045e1e1e864cb60803aeeffdef771",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\experiment_config.json": "7c317db20a1a1d0e8b0f537617b68688f1005581ef7f339645f165e1ed190bd4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\freeze.json": "f72803df3e13e16abbc38a0626b422f304dbbefa4305a2db308a04fca4024c17",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\paired_outcomes.csv": "0cad26154eeb69cf969712c394e0e5403af3b1c83436251ca2862232fbc7c6eb",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\README.txt": "840f1d8af2d82361a1271955f3127641cc701af92ca8acfa4dbe9b27b8fcc9a8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\run_manifest.json": "87df84cd6ea4b6aeb608e6aceb661753d63fd74ecf447412b264cb3c19f5530b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\seed_20261206_trace.csv": "50ed2a0b6ad4bd39821f0d0fe2a1c4741cbb193a86d2543da19a1f7c37e571a8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\summary.json": "554cec9c603a8985667584ae78476613e3e51e0373888447009c76284339ad73",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\lookahead_boundary\\models_before.py": "10c5f144e5e3cae6daa9875ca9847f116e4b8332fb7bf2f91d3ac1a33ff6aee4",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\manifest.json": "cac28e253227c6808ada09247d1f24194d3b1d16091a67882a6661ae5be1d965",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0000.json": "d5b26be3c67f21ced9cb3db637354e2202fb16d02c9aaef4ccfb0a9a65098f55",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0001.json": "82cf6b4d65034cb5743b6652cb0f0f4c7aa031bc1cd39406b491ec205f5a1865",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_lie_0002.json": "ad79a85f1f71efc316356446f3e6e4a0bb761a0725a88223ca62212cca4909a0",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0000.json": "82928805d273a3945febd9e05978d7936b9476f13d079c95c792e49ffffd7729",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0001.json": "e8844ce28c60999598495a093b7503a9647cd572a9247ee55785d8a9f3a807d5",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\team_win_probability\\trials\\R_silence_0002.json": "1ed3ead213e0997b900629db893de464872686b456487572d0bbdbd29fc9dee5",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_lie.json": "a1400423dcc094768dbe092bdc5535135a2fd31c7a8f0ab57b48e705dce31122",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_lie.pkl": "d0ac23c27955e57d10517cf7c6979f3260a83dca94a8f26d577adf04e58e3f80",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_silence.json": "f4fda00de1151e997e692c46706e747abac31b4024712ee71672d05e22e132cc",
+    "results\\disputed_hand_2x3_experiment\\outcome_card_selection\\experiment\\checkpoints\\R_silence.pkl": "0bb0a69733b77fe8a728346a3d0b4b46c20240f8d171dffbfa8f84c5dffef16c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\comparison.json": "4a1d8013117f705326fc2e1d54e19670c26b8e18b7f0dda04c887fc58ac56142",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\models_before.py": "864821589149b75196cbe84138bf17d17ea7828eaa4a11d4f585f417b9cba3f6",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_0.json": "3669316a6c7b664f51b538dc33a2ae3c56ff73ad06998b4a15911f8648fa8489",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_3.json": "bd0f1b80e204d67ff180ec33f8bd3641020ceeba70acb1d0fac4579e8a81b1a4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_0_4.json": "481a52846ca2f3372118d618125da5c21bc6504d85aa285192370d8bdcf2586d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_1_3.json": "9501f9508879829083e0cd952d47e4d3922b0c489b6753ecd97058fee3241f7d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_0_6_3.json": "94c651052529d7ecc6b8b9c906c8a4623ad27b6c6c88f3602d83c2b85376c431",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_0_3.json": "bd0f1b80e204d67ff180ec33f8bd3641020ceeba70acb1d0fac4579e8a81b1a4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_1_3.json": "9501f9508879829083e0cd952d47e4d3922b0c489b6753ecd97058fee3241f7d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_1_6_3.json": "d675d5281505dc0653c7ae0fc8bc1e8b3c063187aaa08640edb9ea4e24ef410b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_0_3.json": "bd0f1b80e204d67ff180ec33f8bd3641020ceeba70acb1d0fac4579e8a81b1a4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_1_3.json": "9501f9508879829083e0cd952d47e4d3922b0c489b6753ecd97058fee3241f7d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_lie_2_6_3.json": "850df9686c6620d4b7b37ab1aea6714c572bc034559ecf4733e4a7fe3b73c688",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_0.json": "e54b95628bdf7db420aa3fecb0e38cd4938d9e0ff9f3a2831c2e627e2767d1dd",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_3.json": "d6b1bcc7cb82c15e61786b1cf73f8a7d62c135235b3737f9e5ce11ff66e2b3e2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_0_4.json": "0d56158244a2f64ee61460609ce468f0b0d870e08928b74a634cae0cc8904afc",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_1_3.json": "39284e595e74350e96b6fcf21bfda669f97a0efc61747901006d83df2f896985",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_0_6_3.json": "1b51ac0a77385570a5b647cf50aa71ff98171988f7be7bf2205dc4a3934d51c4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_0_3.json": "d6b1bcc7cb82c15e61786b1cf73f8a7d62c135235b3737f9e5ce11ff66e2b3e2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_1_3.json": "39284e595e74350e96b6fcf21bfda669f97a0efc61747901006d83df2f896985",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_1_6_3.json": "7d934363da69668c1c2d3b12283eaef18b2fac01d9e5cb34b3e928385c803831",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_0_3.json": "d6b1bcc7cb82c15e61786b1cf73f8a7d62c135235b3737f9e5ce11ff66e2b3e2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_1_3.json": "39284e595e74350e96b6fcf21bfda669f97a0efc61747901006d83df2f896985",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\patterns_silence_2_6_3.json": "149de15f2b6b36094703d37f8c1ec258e2fb44443757ecf9953ae92b80bc373c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\saved_ballot_validation.json": "88d0da7f15f67680871fa4688de3ed78dd81b7d398ac4a1f9e1bc617333163de",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\forecast_evaluation\\summary.json": "9da5cf6706b6db411ece395366ca91ec0f0d25613b350b5cefd48af026c1b325",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie.json": "2c414df81869667f8fb1320ad08e8abdc74296cfc5540dc414fca33b1f92abe4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie.pkl": "e132b446c443cd98c8952d0bc0607c49ad1d8c615f8404259c224c89ef83f31e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie_first_vote_states.pkl": "eaa731afb51f371fb2ae80c1ad95414149dce3608423425e489aadc24b05a424",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\lie_first_vote_trace.json": "4706a9ac8f89a79fa066f4e2bfd1e8d9c2c4be9baae56c6b3e9d76320ac25294",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\outcomes.csv": "67e3c3de4ad536d510b8b45846e3712a7b1a5234e846711ff40b06b65fea20df",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\post_daniel.json": "dfc116a99debd1af60b64ea12b88faeea325da475fa1e604b4b02fb0947e6b1a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\post_daniel.pkl": "d830d3ed0a027cc4797b456931d06f28003b9602da1a4f114100332251823437",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_config.json": "d4f2e1655e865b6b895e840454c70cfcddc578912aed0da6e01624109bb32c7e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_policy_parameters.json": "a92a5370170c9c77db1c150bfc0f3f17f98f5fc707e8439cce608143165978b1",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\resolved_settings.json": "9935c81a575b89e324b98e99831b1824da8b25bd6be551e2ae11eabd3b619b9a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence.json": "94eb7a382f02943a553ba3354606f32207353728509d71334484593000fe8839",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence.pkl": "f8f7d269b90cf52fc4565f31d8c644e7dea841856c1b174466072372c7c4183b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence_first_vote_states.pkl": "67c220710f7e0b55c50f418a2f3ca910448938dc49cc8f86fc4734ae13918e3b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\silence_first_vote_trace.json": "8880639d50dd237400c90fd45084f991016b7018a911701ef1370b364e3ef64c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie.json": "2c414df81869667f8fb1320ad08e8abdc74296cfc5540dc414fca33b1f92abe4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie.pkl": "d0cd94056b89a9206500bdff753b0967d3d49d715daaf7d233f6680014663705",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie_first_vote_states.pkl": "47f22291a1ee067449320f0356437ed13b9c37a4b3bba1add25bbc30b729457d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\lie_first_vote_trace.json": "093d6aef3918ee3803e2cc34052e2f6175dfca0366f4aa5f17d1b32e9040ca6b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\outcomes.csv": "a44dadc90bf73e88035b4a97796822bdd2f522decf4b4528938cb089b959486e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\post_daniel.json": "dfc116a99debd1af60b64ea12b88faeea325da475fa1e604b4b02fb0947e6b1a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\post_daniel.pkl": "6e5df315569362b5cee1b70b29bb3fff23f407e3af40e0517baf3b20697bf6eb",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_config.json": "7c317db20a1a1d0e8b0f537617b68688f1005581ef7f339645f165e1ed190bd4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_policy_parameters.json": "5768bc3a558d0996ec06095543d49acc7aee23f39e079f5cbf5c1a1a53588b3a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\resolved_settings.json": "16e1cac90d2abaf936af5013380ce17dd6b6ef05079557ecaf1bd5063a788df2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence.json": "94eb7a382f02943a553ba3354606f32207353728509d71334484593000fe8839",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence.pkl": "095cbb7e0f6bd34f7300429a0e475d717ad1680f7b3abc05383303f0e3e9810d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence_first_vote_states.pkl": "25da8adacb57e34ae0faf96ed8c8653d4c8f05d090e78209e0471793f0c7ddbe",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\silence_first_vote_trace.json": "f9005ab4bb4d78c57195021af8ff81fbf0a1af496f0a790b5866dbd185dd6aad",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261206.json": "8327c9e07a9a1a4d2ffba4d9f5db562c55044e678f487bab8c60e007191fbd3b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261207.json": "c66113676b709da8f0de4eb5385841dda54c911d6f1618eb983a3639896767a6",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261208.json": "94782c37cc0469f9f802fb538a8d352257ff6170523c9bd71dce9b2d1b76cbf0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261209.json": "b98f7b71a0bfb438fbf2b653fc753e2de558ccb941fd6be1954b7368179c4ad3",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261210.json": "c966a4639a842aef8654987a680ca2b700c4bc5aa537ceb175756a55fe691c3e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261211.json": "775f34db018b91e3c2f675b9045341a563889782131c416b8c30ff7258047078",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261212.json": "457e155b253b02a35b4fbbed44bac96dec38cd06e9386a40ce11a09713df2916",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261213.json": "a8967c702921bbcf095b0a394775947350b534afdbcf90f3c5c7c796a3199ec0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261214.json": "3c12000ee544b1c5d56ec47449d840bac753fff96a7921b938da99568c09d842",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261215.json": "95b59bab1d48876e8cd52ad004dc203bbd9665b29eeb0ebd658fde198ea91c73",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261216.json": "69c2797d901085e7c2aad060c69e9dbd43bc93b68c28fcf8a90d59ec13586611",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261217.json": "3b3c8cc0b95a276f31d2b6f872a25446e750d14224a90b1f0ee2a6b705e78764",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261218.json": "25e26ab6057ff627bce1aad07053115c3b0fdecb856443f2c50489b0f256097d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261219.json": "715a3bd5ca438cff0c7f1b2c5d8c5f2d6c397fa553153bbe134c0871958c410b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261220.json": "2c95c39363d581bb93a547246d2c47f2405f768061101f2bad4233901ea0981b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261221.json": "4b71fc5f9ffc550b48202edc353f510721d70ca2d3bd9ca2db0df7388cac3ad0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261222.json": "d713401bff2deaebda00b1148fc58bd03516b203fc0624462fe46ca460bd6c7b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261223.json": "45cbed9087541ea145628744be1983f366905135c18f4d5e74f2d6ce047ade77",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261224.json": "89f3784851b563f379b7c9564979f7e0a009f387d9a8b341da0a4d2e20637198",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261225.json": "bd97129d3ab9b76817d2438fd572e968e6a6438915514dbbc9155892addb7356",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261226.json": "084ee4aecd4c8166c3b3e24b2f36afb5bd212b4ecb53874c4a7e0cee9d61761b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261227.json": "7b07658d21ff810969e2159be9a75982fc4a2d819cec26c7dc72e87114ee97d6",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261228.json": "7f5626ef0ccedc48c2879ba0bca3a7960727156ef4de7d91df2725deb1af1b95",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261229.json": "d77a3ec81dbc4562650003ec51705bbd5b991a7eb9b6d2ed423f6c40ccf71b84",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261230.json": "61705b7a91ffe90e9bb4e91f26e7864f42e3abe5c8fe1cfb22840d599e907d4d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261231.json": "63877f4a60b65faa31e1ff17968c3dba9240914b7a41b76d3ded60dc76df265d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261232.json": "582ded25526485ed04f5c93854e88a63ee377ee7cf019f14ca179d6c93f072a8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261233.json": "5bd159a1aa46b4177f91e248f8f1db9f8c6dd7974b4beea6bb3de81b9972825d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261234.json": "8f63c106b391f4dd030a3fb0481fca75d211660c54bfacc28a11a337ab0a197e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261235.json": "0d5e26e9b71a7c64b715bd02a4a55737d0a7fde1d3520209a870394df58d8626",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261236.json": "cea60ea7c9dced02620a4d4cc96f7b88aa30500d8d638f6c2533439d27f05804",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\lie_20261237.json": "94228a50957e673a53dc6149a4eae0373f1b3f5ef4a99bc0e48e5d484eddd384",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261206.json": "23fd3e4fb965a2dda287c7dadd75ca0e5e7b165fec41db1894f09648d4147cf0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261207.json": "720c0d7c798a810b5afe618ae7a8d7ab692590d179f67372d577149208608e7d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261208.json": "b4bd656e53a38993e66cc454fe9ee7f5b20473c40318483231f7d2d11ed9a57c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261209.json": "f95a4c86d6e83078f54c237123d8abbb6633302b908cbec1db209cd2b6b775f0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261210.json": "bfe8816980b3439e87f630b740c330c116d567070db88b998fdcd199f3378f1c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261211.json": "a66f11e9d5378f799498b08820a6a4ff285071cb0a85ac00a42f50a86ef570dd",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261212.json": "3677b49220db6afa68c6c3cad35460b89e35610a3f179be0d74a061dcbef8d28",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261213.json": "0398ef6ad1e5b3c3944b84a40fd7474fb0d8b917a53171fac8c2ae65982c6bdb",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261214.json": "bf40853fece5d8b70d1f0f81691427572a6f3bf0c22b1ed5532fd155ff335417",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261215.json": "887c10a1f8980331c46952393cd3a20afb42c643719e10b449c0a344c6f63578",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261216.json": "11e45c73304a9574e4ffe26c68160cebdc825ac1311708dd483a45f559e8cdb0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261217.json": "ae1bb7ccfd5919be6b73bc25399485baaf26b5d2fc3bb34165a824e027c520ec",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261218.json": "fc42bb08ebdb965b249907d94ffd48ea381fe0e361963d3fb0524b9adf174448",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261219.json": "3604f8b475f918fbc24657d88fd5d41748f800a013d4f22b482ae7ad80987572",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261220.json": "389db93e8ed2222bf5ded8795455a22a0b8f02eacb100659ea03afca34da7e84",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261221.json": "67a0bc6d7cc0338aa5f9256665437fbdd684aef3166528ed36373a472ab8f6a2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261222.json": "7af712519e58a88cc084c5a98009d8def940a2e7c5e99a640ef5c63f887e0b74",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261223.json": "595c2aa342a6f4bc225dd5d92e41c5eba71d2c0ada708485f3206d0271ec741a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261224.json": "d3158cd0e39e1d74fd61f88b3f838bad887977b24c7a5402b041915083091fba",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261225.json": "417031f1da8c7ac01409267a1a7db46d98b1a4f29cceaccbd23e59ab519a1229",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261226.json": "73e8ee3f8252b6cc7bc9863ac4803c1abd99aea8d8c65accb130a14d84fb121d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261227.json": "47b88e36cc55012c9585c284041b1e4131e8d236115b3ef0c0f7ff08edcd1ee4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261228.json": "dbd6bae01ce44775edee52cc7b3a32c0d3b5d44a755b6b3673c9ce9e86a012a8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261229.json": "392b7466c968ada03142d65e2dfc28f83c9ea3ad62995655809298189053567d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261230.json": "a5d7b67c0a414894b914a818c5a540b2081592fac518b6a1a169b0177fb2e97d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261231.json": "6a32aa632a79fa7009a7dfb936c875a36e3c3a14a8926847ba62fe5dbe84970d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261232.json": "783b8e6badf0feb1a0c3c93fcfa7a4fad774567fc9d059a9286f1b02520f5871",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261233.json": "cb043cd3000724db437f0c9a92fc2a8f5092ddad546ecb80d2da06c532b70342",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261234.json": "35329194b11b621fcc21f2ea03683f5d786199183fcea7e8fc4a063286ab46a9",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261235.json": "2c9730a15050c957da025d6c298b901940853593398fd03f646c1c675a7e88f9",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261236.json": "1b5297e5f31c01599f6f73c4fafb534b1a118f016b3cce8f178df788241d4101",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_20pp\\trials\\silence_20261237.json": "0932875fef379f42a3b56f95c558ae6654d8000cf706bb3dbfdc6b04b27bc6ad",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261206.json": "81adcdf56e128ab5a979ae49ed7d5e79d971016acedcd2959b9d3fb6a588fb2c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261207.json": "079f007fbcfb78d7e291a5087e42ac634c3eef077e3b75ccf6c58630e050b858",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261208.json": "1ebec2f766bbe7c9456914a6e84618de23155198c035def22f8f2da19418d437",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261209.json": "1dd35027a1153bd24ac9334c931393afd33c19fc7e8eb837bb24a351f748bc3d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261210.json": "ee589a7c12d23c0d4ede3ad3804f6357c0496024cbc5916e5947ee0a76aebbc8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261211.json": "ee3b7346b6994f69c8df1bb8917885a4374c69839c55cad2d47d4c1ccf5dcd60",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261212.json": "e9dfbafbcf6bdf98a540164ea52df6ac042fb772ea85d2556e8a9a7fd21d58ae",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261213.json": "c575370a46de858b4b42838d5f92a1062be44510c58dcf5b0e9815168929e4a0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261214.json": "ba5d3f129fdf00a6527019957aae0f310f1b6d0ac29bdc2f4e40256d3f3f387a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261215.json": "8940407e7456973f331001047bbce10dac027a1ed677301f3442b61a11f5be0c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261216.json": "94d55f37a571536c7d2b127116cf9b7b58cbbefc1293627fb331edc938b2f5c5",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261217.json": "a3d791ce9b8d591709738590b1678bc416687929784bbaaddd7d7f883ca29915",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261218.json": "7cde0d8dcc3a9a7c8cbed671867c717a839ee68086c02af50fc1c50144d3228e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261219.json": "1ea7e038802f950bee119bd57f4b966123f2908c0d8fff48b2a026dd8b9555b6",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261220.json": "5cc2edd6ef2b6d9d99152f0d293b607a5ff4fc8050bd6591a851668017f966fa",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261221.json": "14b7a56545652b9d6e84afe6f1dec82566b3c8d231e0757a4c89eb081754d5ed",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261222.json": "1299c36e34be4275c9d4e78328db745bdc4d0cff6b6b4636124cc8714bf22f47",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261223.json": "cbe7549b1c20c05ea5d07e96052b324df08d68a42cb6007a1619785ea29b4b37",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261224.json": "eb631839cf21a5b44db676584faaa397282088734d943f35d39a84602e52ed4b",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261225.json": "a41dd5eb80da417d66693749393ad90e66eaed449c5fe7b668d62e3cfa8de0d1",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261226.json": "1aa586c6be0bde0658bebb2fadbe31a2f32ce4a48884ca8e9df229d422130931",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261227.json": "c5a76ea924397cf088a3aed2b4c78ed052d4a5bdad24a86e14df35c41b5a2271",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261228.json": "a007145df1fe53b9411ab670c553e34b9ab7ebc4f9eab70398495b7a69e9aa7c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261229.json": "3699b792d4b38d97d763caea456d0b803d77aa599da4e10310c00b7801164021",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261230.json": "01558dc15fde0cdb971925afe3a8ea5e5f124e77646838a2e581d000ea78e0d8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261231.json": "9f76ff33426fbd8206f72c813eab9b5f09240420b18f42d20c1124a113d78af9",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261232.json": "324f19c0ba65c9592fd8b3565a66a568236f46ab9ccac33c9af8db90f1415c43",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261233.json": "d0f1fb87216d8b3518ae26f026975e9b3978524aed7194c28b9cb6417616cfc8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261234.json": "bf17a7cbe5d1a8162c30023a3fe57c6a8125e3b9cbb29d8f1a4b12ace2ef37e9",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261235.json": "c9b4076b0ecdf54a161801b8bad33e75e6fe9f05debf369f081b584c5fbff855",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261236.json": "b38ce7feadd7f85ace98b740e93f0052a88560d832efbbbe8da7a74dbce433b0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\lie_20261237.json": "40c1912e0932af40985f0e1ace6e17cfc065e8599afc535ae1786339a097a0ef",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261206.json": "a79b8a95fe38a1fe09f19da088d7f9bb62c3ec9c5290dc623ec93c82a590a26c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261207.json": "e4ed027e4ff68d41102c5c67d30aabf07df11159c706b24b30e34327b5d39689",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261208.json": "b7f968aa5216b5031e18ca7e708f71dbd305b7dfae211c74102fc97798a5277d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261209.json": "3e71f740551eb6b0a0fd9bcf5cb098f21da988f57335f4bf9034bd610540fc29",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261210.json": "ce5429ee031f16e6b025f325994b1618fe43873f0499232d7c5fc31eb396ac12",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261211.json": "7d2ad405541a1523b5eee01c35ac45624e5f34a81e07ab68ddcfaf95318aa30d",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261212.json": "8294976c57e269d5fdbd4eee7a7d9f18f6d75f182ab9956684a6e8d34e842b73",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261213.json": "4751ea2aaa2cd50842c03eb13fd6e8ab28aebeed3187606aa6acdcf4020c17d2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261214.json": "2e07569fa8d0aa02866e601e5dbb8f2a4dadf4aa1e7ece8012b183fef5b9ef80",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261215.json": "fd86f9493afe386ea6f11995f81644ce92d02261aacf63393b8b3e057d98ddc5",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261216.json": "5ad6d31562a401af837f64b252a893bb4fddaa884b95b89955ba1e8c2956d7dc",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261217.json": "cc1394e3596e719cb07268c8f0610a73a1ca62ec5f76f61c329948c8073f21c5",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261218.json": "72f052418aba0335a11fd64ae1b5e69d6be06f05641b612bfe64c4ea294f3921",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261219.json": "9b97ead6844877503ff76e65992f1660d9c63afee8cc1ea263f9792f433c34f2",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261220.json": "9f7c766ceee482542cb1f9838e2a9bed6252a8793e894fb6787fbcc5ea5e1cf0",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261221.json": "f0aa602f5851ca25d215345b69874c2ce519842710147badc93b4e2582cf94c4",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261222.json": "17e53535f5d4b58f6b5a6ff6e22e2a588bf7557e43c53573a56aaa1b2ba7e7ed",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261223.json": "ac7e8ab5b48e991cbf5443dc4cbf05c950c7f7770902d0feadcebcfe91e8355c",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261224.json": "e08811c3807d582f8aeed7d82fb41431f0eeff40c2321d75a6542c4b15e46015",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261225.json": "d6ec3d26730b44f555e15dcb2259475c92697af0228e443971fd1a05edddc26a",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261226.json": "84e0d15deb6ce753ecb8145b58bea1063bc669fd107ab3f5e9bdd0b34f58dfae",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261227.json": "4e29016c8db4c71550bbb6d79a0c2674cf0ab4ad1d3230d2b86f6521b9bd218e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261228.json": "b7c61bba2f71125e9d22e1d43f4b73b8f59b4f088c137030751a7f55efeb88aa",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261229.json": "e980c5468c50ac80127d93e232d8b3898930ce485a3e18c17134020d1f16be91",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261230.json": "04c935144f7c05096cfdc568dad7c7bfa913ad249267b37a6075fbf169bcd648",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261231.json": "79f928fe8b4431ad4e21c7e68319cbe0f4184ace7483f275dfeb733639f5104e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261232.json": "d475739311f4d2a5fd1f85dfc24135adc7aa7fab74cd1e97497646ca57f6c16e",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261233.json": "c90bcccf8dfb01fd2a366ae49b30f7ba280e83c87152e5163f66756629b8d381",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261234.json": "8ec662b18c913b9c704a6b8468ba379a3a2fd1f45a6d4364b749058f02340bc8",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261235.json": "3931d9b2627f00c4366eb59fcad4afc4ee94178f62faac7fe00e47625dfaffeb",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261236.json": "1542744f2393581d688d34d368fed2b19cc845684169a389e2c4324399045464",
+    "results\\disputed_hand_2x3_experiment\\frozen_red_pair\\silence_0pp\\trials\\silence_20261237.json": "7347023980cc04664986eaa76432f069950c2dff801850ef898cc6d85438a347"
+  },
+  "static_checks": [
+    "all copied file hashes match originals",
+    "all Python files parse",
+    "runner ASTs match originals after removing path setup and documentation",
+    "historical forecast inputs are present"
+  ]
+}

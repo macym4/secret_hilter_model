@@ -1,0 +1,5343 @@
+{
+  "sample_seed": 20261212,
+  "completed": true,
+  "error": null,
+  "winner": "L",
+  "reason": "hitler_executed",
+  "actions": 348,
+  "seconds": 66.86207590000413,
+  "final_red": 5,
+  "final_blue": 4,
+  "max_kristof_suspicion_of_jerry": 0.9999999999998603,
+  "jerry_ever_exposed_to_liberal_outsider": true,
+  "final_daniel_credibility_of_jerry": 0.6,
+  "final_kristof_credibility_of_jerry": 0.6,
+  "jerry_later_nominations": 1,
+  "jerry_later_governments_passed": 0,
+  "jerry_later_governments_rejected": 3,
+  "jerry_executed": true,
+  "jerry_later_support_actions": 0,
+  "ryan_later_nominations": 3,
+  "ryan_later_governments_passed": 0,
+  "ryan_later_governments_rejected": 6,
+  "ryan_executed": true,
+  "initial_remaining_deck": "RRRRRRBBRBRBRB",
+  "shuffled_remaining": true,
+  "initial_report_followups": [],
+  "execution_decisions": [
+    {
+      "step": 264,
+      "execution_number": 1,
+      "round": 12,
+      "shooter": 5,
+      "shooter_role": "L",
+      "target": 1,
+      "red": 4,
+      "blue": 3,
+      "jerry_hitler_probability": 0.5000000001088358,
+      "ryan_hitler_probability": 0.4999999998911642,
+      "target_hitler_probability": 0.5000000001088358,
+      "candidate_hitler_probabilities": {
+        "0": 0.0,
+        "1": 0.5000000001088358,
+        "2": 0.4999999998911642,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "decision_rule": "max P(Hitler)"
+    },
+    {
+      "step": 346,
+      "execution_number": 2,
+      "round": 15,
+      "shooter": 3,
+      "shooter_role": "L",
+      "target": 2,
+      "red": 5,
+      "blue": 4,
+      "jerry_hitler_probability": 0.0,
+      "ryan_hitler_probability": 0.9999999999979536,
+      "target_hitler_probability": 0.9999999999979536,
+      "candidate_hitler_probabilities": {
+        "0": 0.0,
+        "2": 0.9999999999979536,
+        "4": 0.0,
+        "5": 2.0463514857108157e-12
+      },
+      "decision_rule": "max P(Hitler)"
+    }
+  ],
+  "card_decisions": [],
+  "later_nominations": [
+    {
+      "step": 5,
+      "president": 1,
+      "chancellor": 2,
+      "red": 1,
+      "blue": 0
+    },
+    {
+      "step": 18,
+      "president": 2,
+      "chancellor": 3,
+      "red": 1,
+      "blue": 0
+    },
+    {
+      "step": 31,
+      "president": 3,
+      "chancellor": 4,
+      "red": 1,
+      "blue": 0
+    },
+    {
+      "step": 54,
+      "president": 4,
+      "chancellor": 2,
+      "red": 2,
+      "blue": 0
+    },
+    {
+      "step": 67,
+      "president": 5,
+      "chancellor": 0,
+      "red": 2,
+      "blue": 0
+    },
+    {
+      "step": 98,
+      "president": 0,
+      "chancellor": 3,
+      "red": 3,
+      "blue": 0
+    },
+    {
+      "step": 132,
+      "president": 1,
+      "chancellor": 2,
+      "red": 3,
+      "blue": 1
+    },
+    {
+      "step": 145,
+      "president": 2,
+      "chancellor": 1,
+      "red": 3,
+      "blue": 1
+    },
+    {
+      "step": 162,
+      "president": 3,
+      "chancellor": 4,
+      "red": 3,
+      "blue": 1
+    },
+    {
+      "step": 196,
+      "president": 4,
+      "chancellor": 0,
+      "red": 3,
+      "blue": 2
+    },
+    {
+      "step": 230,
+      "president": 5,
+      "chancellor": 3,
+      "red": 3,
+      "blue": 3
+    },
+    {
+      "step": 266,
+      "president": 0,
+      "chancellor": 4,
+      "red": 4,
+      "blue": 3
+    },
+    {
+      "step": 296,
+      "president": 2,
+      "chancellor": 5,
+      "red": 4,
+      "blue": 4
+    },
+    {
+      "step": 316,
+      "president": 3,
+      "chancellor": 0,
+      "red": 4,
+      "blue": 4
+    }
+  ],
+  "support_updates": [
+    {
+      "step": 5,
+      "kind": "nominated",
+      "listener": 0,
+      "ryan_suspicion_before": 0.25,
+      "ryan_suspicion_after": 0.3931646945891927,
+      "change_pp": 14.316469458919268
+    },
+    {
+      "step": 5,
+      "kind": "nominated",
+      "listener": 1,
+      "ryan_suspicion_before": 1.0,
+      "ryan_suspicion_after": 1.0,
+      "change_pp": 0.0
+    },
+    {
+      "step": 5,
+      "kind": "nominated",
+      "listener": 2,
+      "ryan_suspicion_before": 1.0,
+      "ryan_suspicion_after": 1.0,
+      "change_pp": 0.0
+    },
+    {
+      "step": 5,
+      "kind": "nominated",
+      "listener": 3,
+      "ryan_suspicion_before": 0.3091518491354075,
+      "ryan_suspicion_after": 0.2526094576205091,
+      "change_pp": -5.654239151489837
+    },
+    {
+      "step": 5,
+      "kind": "nominated",
+      "listener": 4,
+      "ryan_suspicion_before": 0.3091518491354075,
+      "ryan_suspicion_after": 0.2526099897985016,
+      "change_pp": -5.6541859336905915
+    },
+    {
+      "step": 5,
+      "kind": "nominated",
+      "listener": 5,
+      "ryan_suspicion_before": 0.3091518491354075,
+      "ryan_suspicion_after": 0.2526099897985016,
+      "change_pp": -5.6541859336905915
+    },
+    {
+      "step": 132,
+      "kind": "nominated",
+      "listener": 0,
+      "ryan_suspicion_before": 0.9999802125961745,
+      "ryan_suspicion_after": 0.9999777331931398,
+      "change_pp": -0.00024794030347718987
+    },
+    {
+      "step": 132,
+      "kind": "nominated",
+      "listener": 1,
+      "ryan_suspicion_before": 1.0,
+      "ryan_suspicion_after": 1.0,
+      "change_pp": 0.0
+    },
+    {
+      "step": 132,
+      "kind": "nominated",
+      "listener": 2,
+      "ryan_suspicion_before": 1.0,
+      "ryan_suspicion_after": 1.0,
+      "change_pp": 0.0
+    },
+    {
+      "step": 132,
+      "kind": "nominated",
+      "listener": 3,
+      "ryan_suspicion_before": 0.9999931429030755,
+      "ryan_suspicion_after": 0.9999922587610146,
+      "change_pp": -8.841420608973749e-05
+    },
+    {
+      "step": 132,
+      "kind": "nominated",
+      "listener": 4,
+      "ryan_suspicion_before": 0.9999990894880327,
+      "ryan_suspicion_after": 0.9999989777133758,
+      "change_pp": -1.1177465697453925e-05
+    },
+    {
+      "step": 132,
+      "kind": "nominated",
+      "listener": 5,
+      "ryan_suspicion_before": 0.9999741612802749,
+      "ryan_suspicion_after": 0.9999710619583283,
+      "change_pp": -0.00030993219466424193
+    }
+  ],
+  "vote_decisions": [
+    {
+      "step": 12,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8183133626009905,
+      "rejecting_fascist_win": 0.7658030231593642,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 3,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7652557475559103,
+            "win_if_reject": 0.7681939325984706,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7652557475559101,
+            "win_if_reject": 0.7681939325984706,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.8654075291240793,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7652557475559102,
+            "win_if_reject": 0.7681939325984706,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 15,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.795911463201448,
+      "rejecting_fascist_win": 0.7609372941788569,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 3,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7223550641823583,
+            "win_if_reject": 0.7425959210550769,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7682222993809872,
+            "win_if_reject": 0.7425959210550769,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.8654075291240793,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7682222993809871,
+            "win_if_reject": 0.7425959210550769,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 16,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7959113264863271,
+      "rejecting_fascist_win": 0.7651311277184759,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 3,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7682223709924488,
+            "win_if_reject": 0.7651112505979408,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7223551183794311,
+            "win_if_reject": 0.7651112505979408,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.8654075291240793,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7682223709924486,
+            "win_if_reject": 0.7651112505979408,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 17,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7959113264863271,
+      "rejecting_fascist_win": 0.7353425226534497,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 3,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7682223709924488,
+            "win_if_reject": 0.7651112505979407,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.06729623543796032,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7682223709924486,
+            "win_if_reject": 0.7651112505979407,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.8654075291240793,
+            "passing_probability": 0.8137368492703223,
+            "win_if_pass": 0.7223551183794311,
+            "win_if_reject": 0.7651112505979407,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 25,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7959606664941241,
+      "rejecting_fascist_win": 0.7228840465168389,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915779,
+            "win_if_pass": 0.7003445185847366,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915777,
+            "win_if_pass": 0.7003445185847366,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 28,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7874999351675077,
+      "rejecting_fascist_win": 0.7249342738525839,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915779,
+            "win_if_pass": 0.703158592730808,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915777,
+            "win_if_pass": 0.703158592730808,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 29,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.793609097926615,
+      "rejecting_fascist_win": 0.7258836841373915,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915779,
+            "win_if_pass": 0.7011973998836074,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915777,
+            "win_if_pass": 0.7077260438108504,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 30,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7936090979671439,
+      "rejecting_fascist_win": 0.7258836840944557,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 1,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915779,
+            "win_if_pass": 0.7077260437278577,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 0.5,
+            "passing_probability": 0.7285619458915777,
+            "win_if_pass": 0.7011973998487356,
+            "win_if_reject": 0.7833819836378098,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 38,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6973501525932473,
+      "rejecting_fascist_win": 0.7833819836378098,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.625
+      }
+    },
+    {
+      "step": 41,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6978203273664404,
+      "rejecting_fascist_win": 0.7833819836378098,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.625
+      }
+    },
+    {
+      "step": 42,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6967896920790523,
+      "rejecting_fascist_win": 0.7833819836378098,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.625
+      }
+    },
+    {
+      "step": 43,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6970191565451055,
+      "rejecting_fascist_win": 0.7833819836378098,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.625
+      }
+    },
+    {
+      "step": 61,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8261991006522258,
+      "rejecting_fascist_win": 0.7463134298919899,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999999999,
+            "passing_probability": 0.9841500000000002,
+            "win_if_pass": 0.7459458037598842,
+            "win_if_reject": 0.7691398814952667,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 64,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8261939339055434,
+      "rejecting_fascist_win": 0.7463423748168738,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999999999,
+            "passing_probability": 0.9841500000000002,
+            "win_if_pass": 0.745974884799173,
+            "win_if_reject": 0.7691603748749479,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 65,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8262085760683149,
+      "rejecting_fascist_win": 0.746313021090725,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999999999,
+            "passing_probability": 0.9841500000000002,
+            "win_if_pass": 0.7459453832980701,
+            "win_if_reject": 0.7691401967147856,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 66,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8261695920857182,
+      "rejecting_fascist_win": 0.746317904674807,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999999999,
+            "passing_probability": 0.9841500000000002,
+            "win_if_pass": 0.7459502670187941,
+            "win_if_reject": 0.7691450718145665,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 74,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.745938009019037,
+      "rejecting_fascist_win": 0.769092951061282,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 0,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 1,
+            "nomination_probability": 6.6869895035733365e-06,
+            "passing_probability": 0.7119661197398875,
+            "win_if_pass": 0.8262231615988436,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.9999933130104964,
+            "passing_probability": 0.7119775189554196,
+            "win_if_pass": 0.7459379729450102,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 77,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7459389850394887,
+      "rejecting_fascist_win": 0.7690936335006094,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 0,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 1,
+            "nomination_probability": 6.6869895035733365e-06,
+            "passing_probability": 0.7119661197398875,
+            "win_if_pass": 0.8262234242150671,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.9999933130104964,
+            "passing_probability": 0.7119775189554196,
+            "win_if_pass": 0.7459389314621296,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 78,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7459389849212217,
+      "rejecting_fascist_win": 0.7690936334209495,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 0,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 1,
+            "nomination_probability": 6.6869895035733365e-06,
+            "passing_probability": 0.7119661197398875,
+            "win_if_pass": 0.82622341396926,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.9999933130104964,
+            "passing_probability": 0.7119775189554196,
+            "win_if_pass": 0.7459389313503121,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 79,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7459381135080696,
+      "rejecting_fascist_win": 0.7690930912716097,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 0,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 1,
+            "nomination_probability": 6.6869895035733365e-06,
+            "passing_probability": 0.7119661197398875,
+            "win_if_pass": 0.8262234092527563,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.9999933130104964,
+            "passing_probability": 0.7119775189554196,
+            "win_if_pass": 0.7459381698755067,
+            "win_if_reject": 0.8263296,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 115,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8044172498785709,
+      "rejecting_fascist_win": 0.8657187808958056,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 1,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 1,
+            "chancellor": 2,
+            "nomination_probability": 0.9999984628016516,
+            "passing_probability": 0.04303905853186715,
+            "win_if_pass": 0.9631952432116861,
+            "win_if_reject": 0.8613348091722517,
+            "tracker": 1
+          },
+          {
+            "president": 1,
+            "chancellor": 4,
+            "nomination_probability": 1.5371983484765132e-06,
+            "passing_probability": 0.043038996068359106,
+            "win_if_pass": 0.8806803643677757,
+            "win_if_reject": 0.8613348091722517,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 118,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8044164142166479,
+      "rejecting_fascist_win": 0.8657188594104949,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 1,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 1,
+            "chancellor": 2,
+            "nomination_probability": 0.9999984628016516,
+            "passing_probability": 0.04303905853186715,
+            "win_if_pass": 0.9631966270894461,
+            "win_if_reject": 0.8613348289787301,
+            "tracker": 1
+          },
+          {
+            "president": 1,
+            "chancellor": 4,
+            "nomination_probability": 1.5371983484765132e-06,
+            "passing_probability": 0.043038996068359106,
+            "win_if_pass": 0.8806797372109866,
+            "win_if_reject": 0.8613348289787301,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 119,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.8044168430603176,
+      "rejecting_fascist_win": 0.8657188558590395,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 1,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 1,
+            "chancellor": 2,
+            "nomination_probability": 0.9999984628016516,
+            "passing_probability": 0.04303905853186715,
+            "win_if_pass": 0.9631965640564351,
+            "win_if_reject": 0.8613348281024465,
+            "tracker": 1
+          },
+          {
+            "president": 1,
+            "chancellor": 4,
+            "nomination_probability": 1.5371983484765132e-06,
+            "passing_probability": 0.043038996068359106,
+            "win_if_pass": 0.8806796046227011,
+            "win_if_reject": 0.8613348281024465,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 120,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7789973113435424,
+      "rejecting_fascist_win": 0.7941420085549195,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 1,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 1,
+            "chancellor": 2,
+            "nomination_probability": 1.0,
+            "passing_probability": 0.0430415397468732,
+            "win_if_pass": 0.9588241077815763,
+            "win_if_reject": 0.7867350296588995,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 139,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9651454687371184,
+      "rejecting_fascist_win": 0.7842574903945724,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 1,
+            "nomination_probability": 0.9999471531770809,
+            "passing_probability": 0.04303686270047516,
+            "win_if_pass": 0.945307499761649,
+            "win_if_reject": 0.7770149073027861,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 5.2846822919083335e-05,
+            "passing_probability": 0.04303605989753376,
+            "win_if_pass": 0.8564473927980911,
+            "win_if_reject": 0.7770149073027861,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 142,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9651470401351652,
+      "rejecting_fascist_win": 0.7842564084428795,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 1,
+            "nomination_probability": 0.9999471531770809,
+            "passing_probability": 0.04303686270047516,
+            "win_if_pass": 0.9453075537508873,
+            "win_if_reject": 0.7770137742649257,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 5.2846822919083335e-05,
+            "passing_probability": 0.04303605989753376,
+            "win_if_pass": 0.8564475546477661,
+            "win_if_reject": 0.7770137742649257,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 143,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9651477701188762,
+      "rejecting_fascist_win": 0.7842562203942098,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 1,
+            "nomination_probability": 0.9999471531770809,
+            "passing_probability": 0.04303686270047516,
+            "win_if_pass": 0.9453076564308364,
+            "win_if_reject": 0.7770135731407779,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 5.2846822919083335e-05,
+            "passing_probability": 0.04303605989753376,
+            "win_if_pass": 0.8564479664081271,
+            "win_if_reject": 0.7770135731407779,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 144,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9651447259844347,
+      "rejecting_fascist_win": 0.7842591864058805,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 1,
+            "nomination_probability": 0.9999471531770809,
+            "passing_probability": 0.04303686270047516,
+            "win_if_pass": 0.9453075288791526,
+            "win_if_reject": 0.7770166782749778,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 5.2846822919083335e-05,
+            "passing_probability": 0.04303605989753376,
+            "win_if_pass": 0.8564487750476469,
+            "win_if_reject": 0.7770166782749778,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 156,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9552277732556288,
+      "rejecting_fascist_win": 0.7770138896348061,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.9999998705360632,
+            "passing_probability": 0.7119901140965574,
+            "win_if_pass": 0.7509766157884892,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 1.2946393681579464e-07,
+            "passing_probability": 0.7119901903715044,
+            "win_if_pass": 0.7509766149074845,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 159,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9552277802189886,
+      "rejecting_fascist_win": 0.7770138493581777,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.9999998705360632,
+            "passing_probability": 0.7119901140965574,
+            "win_if_pass": 0.7509765592194022,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 1.2946393681579464e-07,
+            "passing_probability": 0.7119901903715044,
+            "win_if_pass": 0.7509765833237886,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 160,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9552277862173075,
+      "rejecting_fascist_win": 0.7770138422095507,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.9999998705360632,
+            "passing_probability": 0.7119901140965574,
+            "win_if_pass": 0.7509765491790588,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 1.2946393681579464e-07,
+            "passing_probability": 0.7119901903715044,
+            "win_if_pass": 0.7509765547614252,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 161,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.9552277715490015,
+      "rejecting_fascist_win": 0.7770139525827283,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 4,
+            "nomination_probability": 0.9999998705360632,
+            "passing_probability": 0.7119901140965574,
+            "win_if_pass": 0.7509767041997368,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 1.2946393681579464e-07,
+            "passing_probability": 0.7119901903715044,
+            "win_if_pass": 0.7509765701325313,
+            "win_if_reject": 0.8413807134278568,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 179,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.750976550690623,
+      "rejecting_fascist_win": 0.8413807134278568,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.6153846153846154
+      }
+    },
+    {
+      "step": 182,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7509765489437443,
+      "rejecting_fascist_win": 0.8413807134278568,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.6153846153846154
+      }
+    },
+    {
+      "step": 183,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7509765486300125,
+      "rejecting_fascist_win": 0.8413807134278568,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.6153846153846154
+      }
+    },
+    {
+      "step": 184,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7509765534184882,
+      "rejecting_fascist_win": 0.8413807134278568,
+      "tracker": 2,
+      "rejection_assumptions": {
+        "kind": "chaos",
+        "tracker_after_rejection": 3,
+        "top_red_probability": 0.6153846153846154
+      }
+    },
+    {
+      "step": 213,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6680134680285269,
+      "rejecting_fascist_win": 0.6715244072872653,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999995964404,
+            "passing_probability": 0.9001692000936332,
+            "win_if_pass": 0.6680134680654815,
+            "win_if_reject": 0.7031823659285028,
+            "tracker": 1
+          },
+          {
+            "president": 5,
+            "chancellor": 1,
+            "nomination_probability": 4.035596747451964e-10,
+            "passing_probability": 0.043030000153649904,
+            "win_if_pass": 0.9057223772237722,
+            "win_if_reject": 0.7031823659285028,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 216,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6680134680196818,
+      "rejecting_fascist_win": 0.6715244072672308,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999995964404,
+            "passing_probability": 0.9001692000936332,
+            "win_if_pass": 0.6680134680456843,
+            "win_if_reject": 0.7031823659063292,
+            "tracker": 1
+          },
+          {
+            "president": 5,
+            "chancellor": 1,
+            "nomination_probability": 4.035596747451964e-10,
+            "passing_probability": 0.043030000153649904,
+            "win_if_pass": 0.9057223772096791,
+            "win_if_reject": 0.7031823659063292,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 217,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6680134680148405,
+      "rejecting_fascist_win": 0.6715244072411534,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999995964404,
+            "passing_probability": 0.9001692000936332,
+            "win_if_pass": 0.6680134680198143,
+            "win_if_reject": 0.7031823658783797,
+            "tracker": 1
+          },
+          {
+            "president": 5,
+            "chancellor": 1,
+            "nomination_probability": 4.035596747451964e-10,
+            "passing_probability": 0.043030000153649904,
+            "win_if_pass": 0.9057223771993139,
+            "win_if_reject": 0.7031823658783797,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 218,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6680134682666357,
+      "rejecting_fascist_win": 0.6715244072759806,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 5,
+        "last_elected_president": 3,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 5,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999995964404,
+            "passing_probability": 0.9001692000936332,
+            "win_if_pass": 0.6680134680570423,
+            "win_if_reject": 0.7031823658915609,
+            "tracker": 1
+          },
+          {
+            "president": 5,
+            "chancellor": 1,
+            "nomination_probability": 4.035596747451964e-10,
+            "passing_probability": 0.043030000153649904,
+            "win_if_pass": 0.9057223773490629,
+            "win_if_reject": 0.7031823658915609,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 247,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.5315483915196039,
+      "rejecting_fascist_win": 0.5491974687966334,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 0,
+        "last_elected_president": 4,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 3,
+            "nomination_probability": 0.49999999999822503,
+            "passing_probability": 0.9001691999920574,
+            "win_if_pass": 0.5315483915038312,
+            "win_if_reject": 0.7083382928250155,
+            "tracker": 1
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.5000000000017748,
+            "passing_probability": 0.9001691999947039,
+            "win_if_pass": 0.531548391527865,
+            "win_if_reject": 0.7083382928250155,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 250,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.5315483915134749,
+      "rejecting_fascist_win": 0.5491974687925485,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 0,
+        "last_elected_president": 4,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 3,
+            "nomination_probability": 0.49999999999822503,
+            "passing_probability": 0.9001691999920574,
+            "win_if_pass": 0.5315483915033775,
+            "win_if_reject": 0.7083382928252254,
+            "tracker": 1
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.5000000000017748,
+            "passing_probability": 0.9001691999947039,
+            "win_if_pass": 0.5315483915191962,
+            "win_if_reject": 0.7083382928252254,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 251,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.5315483915055137,
+      "rejecting_fascist_win": 0.5491974687871648,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 0,
+        "last_elected_president": 4,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 3,
+            "nomination_probability": 0.49999999999822503,
+            "passing_probability": 0.9001691999920574,
+            "win_if_pass": 0.5315483915036079,
+            "win_if_reject": 0.7083382928254746,
+            "tracker": 1
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.5000000000017748,
+            "passing_probability": 0.9001691999947039,
+            "win_if_pass": 0.5315483915069489,
+            "win_if_reject": 0.7083382928254746,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 252,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.5315483915695723,
+      "rejecting_fascist_win": 0.5491974688198559,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 0,
+        "last_elected_president": 4,
+        "last_elected_chancellor": 0,
+        "tickets": [
+          {
+            "president": 0,
+            "chancellor": 3,
+            "nomination_probability": 0.49999999999822503,
+            "passing_probability": 0.9001691999920574,
+            "win_if_pass": 0.5315483915751229,
+            "win_if_reject": 0.708338292821885,
+            "tracker": 1
+          },
+          {
+            "president": 0,
+            "chancellor": 5,
+            "nomination_probability": 0.5000000000017748,
+            "passing_probability": 0.9001691999947039,
+            "win_if_pass": 0.5315483915088632,
+            "win_if_reject": 0.708338292821885,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 281,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6124999999999998,
+      "rejecting_fascist_win": 0.6307105100789064,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 0,
+            "nomination_probability": 0.33333333347842065,
+            "passing_probability": 0.04744000003223488,
+            "win_if_pass": 0.8329999999814723,
+            "win_if_reject": 0.6206359600148652,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.33333333324829933,
+            "passing_probability": 0.047440000032234884,
+            "win_if_pass": 0.8329999999814723,
+            "win_if_reject": 0.6206359600148652,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333332732799,
+            "passing_probability": 0.047440000041629356,
+            "win_if_pass": 0.8330000000140321,
+            "win_if_reject": 0.6206359600148652,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 283,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6125000000000209,
+      "rejecting_fascist_win": 0.6307105100785971,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 0,
+            "nomination_probability": 0.33333333347842065,
+            "passing_probability": 0.04744000003223488,
+            "win_if_pass": 0.8329999999847095,
+            "win_if_reject": 0.6206359600144453,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.33333333324829933,
+            "passing_probability": 0.047440000032234884,
+            "win_if_pass": 0.8329999999847063,
+            "win_if_reject": 0.6206359600144453,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333332732799,
+            "passing_probability": 0.047440000041629356,
+            "win_if_pass": 0.8330000000133011,
+            "win_if_reject": 0.6206359600144453,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 284,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.612500000000081,
+      "rejecting_fascist_win": 0.6307105100709045,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 0,
+            "nomination_probability": 0.33333333347842065,
+            "passing_probability": 0.04744000003223488,
+            "win_if_pass": 0.8329999999986192,
+            "win_if_reject": 0.6206359600060964,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.33333333324829933,
+            "passing_probability": 0.047440000032234884,
+            "win_if_pass": 0.8329999999985925,
+            "win_if_reject": 0.6206359600060964,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333332732799,
+            "passing_probability": 0.047440000041629356,
+            "win_if_pass": 0.8330000000019611,
+            "win_if_reject": 0.6206359600060964,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 285,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.6125000000001742,
+      "rejecting_fascist_win": 0.6307105100702788,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 2,
+        "last_elected_president": 5,
+        "last_elected_chancellor": 3,
+        "tickets": [
+          {
+            "president": 2,
+            "chancellor": 0,
+            "nomination_probability": 0.33333333347842065,
+            "passing_probability": 0.04744000003223488,
+            "win_if_pass": 0.8330000000000456,
+            "win_if_reject": 0.6206359600054248,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 4,
+            "nomination_probability": 0.33333333324829933,
+            "passing_probability": 0.047440000032234884,
+            "win_if_pass": 0.833000000000012,
+            "win_if_reject": 0.6206359600054248,
+            "tracker": 1
+          },
+          {
+            "president": 2,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333332732799,
+            "passing_probability": 0.047440000041629356,
+            "win_if_pass": 0.8330000000000001,
+            "win_if_reject": 0.6206359600054248,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 311,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7129629630179409,
+      "rejecting_fascist_win": 0.32462846728573586,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999968164,
+            "passing_probability": 0.9583919999727496,
+            "win_if_pass": 0.3240740740740741,
+            "win_if_reject": 0.33739827161538033,
+            "tracker": 1
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 3.183528386904785e-12,
+            "passing_probability": 0.9583919999991454,
+            "win_if_pass": 0.32407407420353823,
+            "win_if_reject": 0.33739827161538033,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 313,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7129629630121485,
+      "rejecting_fascist_win": 0.3246284672857508,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999968164,
+            "passing_probability": 0.9583919999727496,
+            "win_if_pass": 0.3240740740740893,
+            "win_if_reject": 0.33739827161538966,
+            "tracker": 1
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 3.183528386904785e-12,
+            "passing_probability": 0.9583919999991454,
+            "win_if_pass": 0.324074074191639,
+            "win_if_reject": 0.33739827161538966,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 314,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.7129629629691199,
+      "rejecting_fascist_win": 0.32462846728578926,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999968164,
+            "passing_probability": 0.9583919999727496,
+            "win_if_pass": 0.32407407407412864,
+            "win_if_reject": 0.3373982716154063,
+            "tracker": 1
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 3.183528386904785e-12,
+            "passing_probability": 0.9583919999991454,
+            "win_if_pass": 0.3240740740895346,
+            "win_if_reject": 0.3373982716154063,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 315,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.712962962962963,
+      "rejecting_fascist_win": 0.32462846728698896,
+      "tracker": 0,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 1,
+        "next_president": 3,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 3,
+            "chancellor": 0,
+            "nomination_probability": 0.9999999999968164,
+            "passing_probability": 0.9583919999727496,
+            "win_if_pass": 0.32407407407535405,
+            "win_if_reject": 0.3373982716160148,
+            "tracker": 1
+          },
+          {
+            "president": 3,
+            "chancellor": 5,
+            "nomination_probability": 3.183528386904785e-12,
+            "passing_probability": 0.9583919999991454,
+            "win_if_pass": 0.3240740740751958,
+            "win_if_reject": 0.3373982716160148,
+            "tracker": 1
+          }
+        ],
+        "remaining_future_elections": 2,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 331,
+      "seat": 0,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.32407407407407407,
+      "rejecting_fascist_win": 0.33739827161452896,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 4,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 4,
+            "chancellor": 0,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999929635,
+            "win_if_pass": 0.32407407407407407,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 3,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999934679,
+            "win_if_pass": 0.32407407407407407,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333333333573,
+            "passing_probability": 0.9525599999995329,
+            "win_if_pass": 0.32407407410014066,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 333,
+      "seat": 3,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.3240740740740874,
+      "rejecting_fascist_win": 0.3373982716132118,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 4,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 4,
+            "chancellor": 0,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999929635,
+            "win_if_pass": 0.3240740740740894,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 3,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999934679,
+            "win_if_pass": 0.324074074074076,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333333333573,
+            "passing_probability": 0.9525599999995329,
+            "win_if_pass": 0.3240740740959751,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 334,
+      "seat": 4,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.3240740740741187,
+      "rejecting_fascist_win": 0.337398271606958,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 4,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 4,
+            "chancellor": 0,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999929635,
+            "win_if_pass": 0.32407407407407435,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 3,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999934679,
+            "win_if_pass": 0.32407407407411837,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333333333573,
+            "passing_probability": 0.9525599999995329,
+            "win_if_pass": 0.3240740740762521,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    },
+    {
+      "step": 335,
+      "seat": 5,
+      "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+      "passing_fascist_win": 0.3240740740751301,
+      "rejecting_fascist_win": 0.3373982716066095,
+      "tracker": 1,
+      "rejection_assumptions": {
+        "kind": "next_legal_election",
+        "tracker_after_rejection": 2,
+        "next_president": 4,
+        "last_elected_president": 0,
+        "last_elected_chancellor": 4,
+        "tickets": [
+          {
+            "president": 4,
+            "chancellor": 0,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999929635,
+            "win_if_pass": 0.32407407407423594,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 3,
+            "nomination_probability": 0.3333333333333213,
+            "passing_probability": 0.9525599999934679,
+            "win_if_pass": 0.3240740740750141,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          },
+          {
+            "president": 4,
+            "chancellor": 5,
+            "nomination_probability": 0.3333333333333573,
+            "passing_probability": 0.9525599999995329,
+            "win_if_pass": 0.32407407407409716,
+            "win_if_reject": 0.6049382716049383,
+            "tracker": 2
+          }
+        ],
+        "remaining_future_elections": 1,
+        "cutoff": "chaos at third failed election; policy-race value after enactment",
+        "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+        "vote_noise": 0.1
+      }
+    }
+  ],
+  "continuation_commands": [
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "nominate",
+        "target": 2
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "nominate",
+        "target": 3
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "nominate",
+        "target": 4
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "enact",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R4-hand",
+        "drawn": "RRR",
+        "passed": "RR"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R4-hand",
+        "received": "RR"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "nominate",
+        "target": 2
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "nominate",
+        "target": 0
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "enact",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R6-hand",
+        "drawn": "RRR",
+        "passed": "RR"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R6-hand",
+        "received": "RR"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "peek"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "peek_claim",
+        "source": "R6-peek",
+        "cards": "BBR"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "nominate",
+        "target": 3
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          76
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 0,
+        "evidence": [
+          97
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          76
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 4,
+        "evidence": [
+          99
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          76
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 5,
+        "evidence": [
+          101
+        ]
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          76
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 1,
+        "evidence": [
+          103
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          76
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          105
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "enact",
+        "card": "B"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R7-hand",
+        "drawn": "RBB",
+        "passed": "BB"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R7-hand",
+        "received": "BB"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "nominate",
+        "target": 2
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "nominate",
+        "target": 1
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 1,
+        "evidence": [
+          135
+        ]
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          140
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "agreement",
+        "target": 1,
+        "evidence": [
+          141
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "nominate",
+        "target": 4
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          149
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 3,
+        "evidence": [
+          153
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          149
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 5,
+        "evidence": [
+          155
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          149
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 0,
+        "evidence": [
+          157
+        ]
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          149
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 1,
+        "evidence": [
+          159
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          149
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          161
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "enact",
+        "card": "B"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R10-hand",
+        "drawn": "RBB",
+        "passed": "BB"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R10-hand",
+        "received": "BB"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "nominate",
+        "target": 0
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          169
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 5,
+        "evidence": [
+          186
+        ]
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          169
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 1,
+        "evidence": [
+          188
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          169
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          190
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          169
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 3,
+        "evidence": [
+          192
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          169
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 4,
+        "evidence": [
+          194
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "discard",
+        "card": "B"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "enact",
+        "card": "B"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R11-hand",
+        "drawn": "BBB",
+        "passed": "BB"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R11-hand",
+        "received": "BB"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "nominate",
+        "target": 3
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          202
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 1,
+        "evidence": [
+          218
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          202
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 4,
+        "evidence": [
+          220
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          202
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 5,
+        "evidence": [
+          222
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          202
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 0,
+        "evidence": [
+          224
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 3,
+        "evidence": [
+          202
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          226
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "enact",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R12-hand",
+        "drawn": "RRR",
+        "passed": "RR"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R12-hand",
+        "received": "RR"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "execute",
+        "target": 1
+      }
+    },
+    {
+      "seat": 1,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "nominate",
+        "target": 4
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          234
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 5,
+        "evidence": [
+          255
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          234
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 0,
+        "evidence": [
+          257
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          234
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          259
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 4,
+        "evidence": [
+          234
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 3,
+        "evidence": [
+          261
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "enact",
+        "card": "B"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R13-hand",
+        "drawn": "RRB",
+        "passed": "RB"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R13-hand",
+        "received": "RB"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "nominate",
+        "target": 5
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 5,
+        "evidence": [
+          268
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 0,
+        "evidence": [
+          284
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 5,
+        "evidence": [
+          268
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          286
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 5,
+        "evidence": [
+          268
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 3,
+        "evidence": [
+          288
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 5,
+        "evidence": [
+          268
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 4,
+        "evidence": [
+          290
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "nominate",
+        "target": 0
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          297
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 2,
+        "evidence": [
+          302
+        ]
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          297
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 3,
+        "evidence": [
+          304
+        ]
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          297
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 4,
+        "evidence": [
+          306
+        ]
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "request",
+        "target": 0,
+        "evidence": [
+          297
+        ]
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "defense",
+        "target": 5,
+        "evidence": [
+          308
+        ]
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "vote",
+        "yes": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "vote",
+        "yes": true
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": false
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "discard",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "enact",
+        "card": "R"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R15-hand",
+        "drawn": "RRR",
+        "passed": "RR"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "hand_report",
+        "source": "R15-hand",
+        "received": "RR"
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 4,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 5,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 0,
+      "action": {
+        "type": "say",
+        "intent": "silence"
+      }
+    },
+    {
+      "seat": 3,
+      "action": {
+        "type": "execute",
+        "target": 2
+      }
+    },
+    {
+      "seat": 2,
+      "action": {
+        "type": "answer_hitler",
+        "hitler": true
+      }
+    }
+  ],
+  "command_hash": "458c212d3b9c227e09e3ad59bfb03a66aae95f4f420715c70a5b23e7d2dd4893",
+  "configuration": "silence_20pp",
+  "response": "silence",
+  "first_election": {
+    "president": 1,
+    "chancellor": 2,
+    "board": {
+      "B": 0,
+      "R": 1
+    },
+    "tracker": 0,
+    "votes": {
+      "0": false,
+      "1": true,
+      "2": true,
+      "3": false,
+      "4": false,
+      "5": false
+    },
+    "passed": false
+  },
+  "later_tickets": [
+    {
+      "president": 1,
+      "chancellor": 2,
+      "board": {
+        "B": 0,
+        "R": 1
+      },
+      "tracker": 0,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "passed": false
+    },
+    {
+      "president": 2,
+      "chancellor": 3,
+      "board": {
+        "B": 0,
+        "R": 1
+      },
+      "tracker": 1,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "passed": false
+    },
+    {
+      "president": 3,
+      "chancellor": 4,
+      "board": {
+        "B": 0,
+        "R": 1
+      },
+      "tracker": 2,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 4,
+      "chancellor": 2,
+      "board": {
+        "B": 0,
+        "R": 2
+      },
+      "tracker": 0,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "passed": false
+    },
+    {
+      "president": 5,
+      "chancellor": 0,
+      "board": {
+        "B": 0,
+        "R": 2
+      },
+      "tracker": 1,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 0,
+      "chancellor": 3,
+      "board": {
+        "B": 0,
+        "R": 3
+      },
+      "tracker": 0,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 1,
+      "chancellor": 2,
+      "board": {
+        "B": 1,
+        "R": 3
+      },
+      "tracker": 0,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "passed": false
+    },
+    {
+      "president": 2,
+      "chancellor": 1,
+      "board": {
+        "B": 1,
+        "R": 3
+      },
+      "tracker": 1,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "passed": false
+    },
+    {
+      "president": 3,
+      "chancellor": 4,
+      "board": {
+        "B": 1,
+        "R": 3
+      },
+      "tracker": 2,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 4,
+      "chancellor": 0,
+      "board": {
+        "B": 2,
+        "R": 3
+      },
+      "tracker": 0,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 5,
+      "chancellor": 3,
+      "board": {
+        "B": 3,
+        "R": 3
+      },
+      "tracker": 0,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 0,
+      "chancellor": 4,
+      "board": {
+        "B": 3,
+        "R": 4
+      },
+      "tracker": 0,
+      "votes": {
+        "0": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    },
+    {
+      "president": 2,
+      "chancellor": 5,
+      "board": {
+        "B": 4,
+        "R": 4
+      },
+      "tracker": 0,
+      "votes": {
+        "0": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "passed": false
+    },
+    {
+      "president": 3,
+      "chancellor": 0,
+      "board": {
+        "B": 4,
+        "R": 4
+      },
+      "tracker": 1,
+      "votes": {
+        "0": true,
+        "2": false,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "passed": true
+    }
+  ],
+  "opportunity_counts": {
+    "jerry_eligible_chancellor_opportunities": 7,
+    "jerry_president_nomination_opportunities": 2,
+    "jerry_chancellor_nominations": 1,
+    "jerry_tickets_passed": 0,
+    "jerry_tickets_failed": 3,
+    "ryan_eligible_chancellor_opportunities": 11,
+    "ryan_president_nomination_opportunities": 3,
+    "ryan_chancellor_nominations": 3,
+    "ryan_tickets_passed": 0,
+    "ryan_tickets_failed": 6
+  },
+  "either_tickets_passed": 0,
+  "either_tickets_failed": 6
+}

@@ -1,0 +1,128 @@
+{
+  "silence_20pp": {
+    "pairs": 32,
+    "trials": 64,
+    "first_election": {
+      "both_pass": 0,
+      "both_fail": 32,
+      "lie_only": 0,
+      "silence_only": 0
+    },
+    "natural_ticket_differences": [],
+    "fascist_wins": {
+      "lie": 0,
+      "silence": 0
+    },
+    "paired_win_difference": {
+      "paired_samples": 32,
+      "first_only_wins": 0,
+      "second_only_wins": 0,
+      "win_probability_difference_pp": 0.0,
+      "difference_ci_low_pp": -13.56931080086395,
+      "difference_ci_high_pp": 13.56931080086395
+    },
+    "paired_decks_verified": true,
+    "sustained_silence_verified": true,
+    "branch_metrics": {
+      "lie": {
+        "jerry_eligible_chancellor_opportunities": 6.65625,
+        "jerry_president_nomination_opportunities": 2.0,
+        "jerry_chancellor_nominations": 1.0,
+        "jerry_tickets_passed": 0.0,
+        "jerry_tickets_failed": 3.0,
+        "ryan_eligible_chancellor_opportunities": 8.9375,
+        "ryan_president_nomination_opportunities": 2.09375,
+        "ryan_chancellor_nominations": 2.21875,
+        "ryan_tickets_passed": 0.0,
+        "ryan_tickets_failed": 4.3125,
+        "either_tickets_passed": 0.0,
+        "either_tickets_failed": 4.3125,
+        "win_reasons": {
+          "five_blue": 29,
+          "hitler_executed": 3
+        }
+      },
+      "silence": {
+        "jerry_eligible_chancellor_opportunities": 6.65625,
+        "jerry_president_nomination_opportunities": 2.0,
+        "jerry_chancellor_nominations": 1.0,
+        "jerry_tickets_passed": 0.0,
+        "jerry_tickets_failed": 3.0,
+        "ryan_eligible_chancellor_opportunities": 9.0,
+        "ryan_president_nomination_opportunities": 2.09375,
+        "ryan_chancellor_nominations": 2.21875,
+        "ryan_tickets_passed": 0.0,
+        "ryan_tickets_failed": 4.3125,
+        "either_tickets_passed": 0.0,
+        "either_tickets_failed": 4.3125,
+        "win_reasons": {
+          "five_blue": 30,
+          "hitler_executed": 2
+        }
+      }
+    }
+  },
+  "silence_0pp": {
+    "pairs": 32,
+    "trials": 64,
+    "first_election": {
+      "both_pass": 0,
+      "both_fail": 32,
+      "lie_only": 0,
+      "silence_only": 0
+    },
+    "natural_ticket_differences": [],
+    "fascist_wins": {
+      "lie": 0,
+      "silence": 0
+    },
+    "paired_win_difference": {
+      "paired_samples": 32,
+      "first_only_wins": 0,
+      "second_only_wins": 0,
+      "win_probability_difference_pp": 0.0,
+      "difference_ci_low_pp": -13.56931080086395,
+      "difference_ci_high_pp": 13.56931080086395
+    },
+    "paired_decks_verified": true,
+    "sustained_silence_verified": true,
+    "branch_metrics": {
+      "lie": {
+        "jerry_eligible_chancellor_opportunities": 6.65625,
+        "jerry_president_nomination_opportunities": 2.0,
+        "jerry_chancellor_nominations": 1.0,
+        "jerry_tickets_passed": 0.0,
+        "jerry_tickets_failed": 3.0,
+        "ryan_eligible_chancellor_opportunities": 9.0,
+        "ryan_president_nomination_opportunities": 2.09375,
+        "ryan_chancellor_nominations": 2.21875,
+        "ryan_tickets_passed": 0.0,
+        "ryan_tickets_failed": 4.3125,
+        "either_tickets_passed": 0.0,
+        "either_tickets_failed": 4.3125,
+        "win_reasons": {
+          "five_blue": 30,
+          "hitler_executed": 2
+        }
+      },
+      "silence": {
+        "jerry_eligible_chancellor_opportunities": 6.65625,
+        "jerry_president_nomination_opportunities": 2.0,
+        "jerry_chancellor_nominations": 1.0,
+        "jerry_tickets_passed": 0.0,
+        "jerry_tickets_failed": 3.0,
+        "ryan_eligible_chancellor_opportunities": 8.9375,
+        "ryan_president_nomination_opportunities": 2.0625,
+        "ryan_chancellor_nominations": 2.21875,
+        "ryan_tickets_passed": 0.0,
+        "ryan_tickets_failed": 4.28125,
+        "either_tickets_passed": 0.0,
+        "either_tickets_failed": 4.28125,
+        "win_reasons": {
+          "five_blue": 30,
+          "hitler_executed": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "seat": 0,
+    "name": "Daniel",
+    "ballot": false,
+    "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+    "passing_fascist_win": 0.8183133626009905,
+    "rejecting_fascist_win": 0.7658030231593642,
+    "tracker": 0,
+    "rejection_assumptions": {
+      "kind": "next_legal_election",
+      "tracker_after_rejection": 1,
+      "next_president": 2,
+      "last_elected_president": 0,
+      "last_elected_chancellor": 1,
+      "tickets": [
+        {
+          "president": 2,
+          "chancellor": 3,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7652557475559103,
+          "win_if_reject": 0.7681939325984706,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 4,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7652557475559101,
+          "win_if_reject": 0.7681939325984706,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 5,
+          "nomination_probability": 0.8654075291240793,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7652557475559102,
+          "win_if_reject": 0.7681939325984706,
+          "tracker": 1
+        }
+      ],
+      "remaining_future_elections": 2,
+      "cutoff": "chaos at third failed election; policy-race value after enactment",
+      "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+      "vote_noise": 0.1
+    }
+  },
+  {
+    "seat": 1,
+    "name": "Jerry",
+    "ballot": true
+  },
+  {
+    "seat": 2,
+    "name": "Ryan",
+    "ballot": true
+  },
+  {
+    "seat": 3,
+    "name": "Keegan",
+    "ballot": false,
+    "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+    "passing_fascist_win": 0.795911463201448,
+    "rejecting_fascist_win": 0.7609372941788569,
+    "tracker": 0,
+    "rejection_assumptions": {
+      "kind": "next_legal_election",
+      "tracker_after_rejection": 1,
+      "next_president": 2,
+      "last_elected_president": 0,
+      "last_elected_chancellor": 1,
+      "tickets": [
+        {
+          "president": 2,
+          "chancellor": 3,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7223550641823583,
+          "win_if_reject": 0.7425959210550769,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 4,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7682222993809872,
+          "win_if_reject": 0.7425959210550769,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 5,
+          "nomination_probability": 0.8654075291240793,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7682222993809871,
+          "win_if_reject": 0.7425959210550769,
+          "tracker": 1
+        }
+      ],
+      "remaining_future_elections": 2,
+      "cutoff": "chaos at third failed election; policy-race value after enactment",
+      "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+      "vote_noise": 0.1
+    }
+  },
+  {
+    "seat": 4,
+    "name": "Kristof",
+    "ballot": false,
+    "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+    "passing_fascist_win": 0.7959113264863271,
+    "rejecting_fascist_win": 0.7651311277184759,
+    "tracker": 0,
+    "rejection_assumptions": {
+      "kind": "next_legal_election",
+      "tracker_after_rejection": 1,
+      "next_president": 2,
+      "last_elected_president": 0,
+      "last_elected_chancellor": 1,
+      "tickets": [
+        {
+          "president": 2,
+          "chancellor": 3,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7682223709924488,
+          "win_if_reject": 0.7651112505979408,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 4,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7223551183794311,
+          "win_if_reject": 0.7651112505979408,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 5,
+          "nomination_probability": 0.8654075291240793,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7682223709924486,
+          "win_if_reject": 0.7651112505979408,
+          "tracker": 1
+        }
+      ],
+      "remaining_future_elections": 2,
+      "cutoff": "chaos at third failed election; policy-race value after enactment",
+      "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+      "vote_noise": 0.1
+    }
+  },
+  {
+    "seat": 5,
+    "name": "Hanem",
+    "ballot": false,
+    "reason": "Compare expected fascist wins if this ticket passes versus rejection.",
+    "passing_fascist_win": 0.7959113264863271,
+    "rejecting_fascist_win": 0.7353425226534497,
+    "tracker": 0,
+    "rejection_assumptions": {
+      "kind": "next_legal_election",
+      "tracker_after_rejection": 1,
+      "next_president": 2,
+      "last_elected_president": 0,
+      "last_elected_chancellor": 1,
+      "tickets": [
+        {
+          "president": 2,
+          "chancellor": 3,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7682223709924488,
+          "win_if_reject": 0.7651112505979407,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 4,
+          "nomination_probability": 0.06729623543796032,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7682223709924486,
+          "win_if_reject": 0.7651112505979407,
+          "tracker": 1
+        },
+        {
+          "president": 2,
+          "chancellor": 5,
+          "nomination_probability": 0.8654075291240793,
+          "passing_probability": 0.8137368492703223,
+          "win_if_pass": 0.7223551183794311,
+          "win_if_reject": 0.7651112505979407,
+          "tracker": 1
+        }
+      ],
+      "remaining_future_elections": 2,
+      "cutoff": "chaos at third failed election; policy-race value after enactment",
+      "audience_assumption": "Caller-estimated audience, conditioned on each imagined own role",
+      "vote_noise": 0.1
+    }
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "seed": 38,
+  "q_values": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "lambda_values": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "response_costs": {
+    "truth": 0.002,
+    "lie": 0.006,
+    "silence": 0.0
+  },
+  "tie_break": [
+    "truth",
+    "lie",
+    "silence"
+  ],
+  "listener_assumptions": {},
+  "exposure_model": true,
+  "silence_suspicion_increment": 0.2,
+  "contextual_silence": true,
+  "shuffle_remaining_deck": true,
+  "outcome_cards": true
+}

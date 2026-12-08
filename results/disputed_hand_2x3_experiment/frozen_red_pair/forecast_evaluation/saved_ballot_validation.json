@@ -1,0 +1,62 @@
+[
+  {
+    "branch": "lie",
+    "voter": 0,
+    "before": {
+      "passing": 0.7652557475559101,
+      "rejecting": 0.7675916439621925,
+      "yes": true
+    },
+    "after": {
+      "passing": 0.795959268198649,
+      "rejecting": 0.7228159491446196,
+      "yes": false
+    },
+    "same_posteriors_as_actual_observe": true
+  },
+  {
+    "branch": "lie",
+    "voter": 3,
+    "before": {
+      "passing": 0.7273609260855151,
+      "rejecting": 0.7471216292119678,
+      "yes": true
+    },
+    "after": {
+      "passing": 0.787723576991646,
+      "rejecting": 0.72531071883246,
+      "yes": false
+    },
+    "same_posteriors_as_actual_observe": true
+  },
+  {
+    "branch": "silence",
+    "voter": 0,
+    "before": {
+      "passing": 0.7652557475559103,
+      "rejecting": 0.7681939325984706,
+      "yes": true
+    },
+    "after": {
+      "passing": 0.795959268198649,
+      "rejecting": 0.722761107650856,
+      "yes": false
+    },
+    "same_posteriors_as_actual_observe": true
+  },
+  {
+    "branch": "silence",
+    "voter": 3,
+    "before": {
+      "passing": 0.7223555060929752,
+      "rejecting": 0.7425969174163526,
+      "yes": true
+    },
+    "after": {
+      "passing": 0.7874857802191586,
+      "rejecting": 0.7247720685783957,
+      "yes": false
+    },
+    "same_posteriors_as_actual_observe": true
+  }
+]

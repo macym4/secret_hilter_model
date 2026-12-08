@@ -1,0 +1,726 @@
+{
+  "kind": "one_reveal_ballot_learning",
+  "deciding_no": 3,
+  "individual_yes": [
+    0.24091652225876314,
+    0.6823524187707847,
+    0.9,
+    0.15014847128779335,
+    0.1624899792242158,
+    0.16248997922421576
+  ],
+  "failure_probability_given_deciding_ballot": 0.941264548166586,
+  "patterns": [
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.017968152038663063,
+      "rejection_value": 0.7238014031751734,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.7085642835858564,
+          "win_if_pass": 0.6992956391199704,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.7085642835858565,
+          "win_if_pass": 0.6992956391199704,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.0034861011558470056,
+      "rejection_value": 0.7273012863068721,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 1.0,
+          "approval": 0.6603282905460882,
+          "win_if_pass": 0.6984534743889341,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.003486101155847006,
+      "rejection_value": 0.727301286306872,
+      "tickets": [
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9999999999999999,
+          "approval": 0.6603282905460882,
+          "win_if_pass": 0.6984534743889341,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "conditional_weight": 0.0006763578826942115,
+      "rejection_value": 0.7519809482424269,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.49999999999999994,
+          "approval": 0.6984310942368975,
+          "win_if_pass": 0.7384225944375175,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.49999999999999994,
+          "approval": 0.6984310942368975,
+          "win_if_pass": 0.7384225944375176,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.1617133683479676,
+      "rejection_value": 0.7238014031751734,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.7085642835858563,
+          "win_if_pass": 0.6992956391199704,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.7085642835858565,
+          "win_if_pass": 0.6992956391199704,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.03137491040262306,
+      "rejection_value": 0.727301286306872,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.9999999999999999,
+          "approval": 0.6603282905460881,
+          "win_if_pass": 0.6984534743889341,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.031374910402623066,
+      "rejection_value": 0.7273012863068719,
+      "tickets": [
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9999999999999999,
+          "approval": 0.6603282905460885,
+          "win_if_pass": 0.6984534743889341,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "conditional_weight": 0.006087220944247907,
+      "rejection_value": 0.7519809482424271,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.6984310942368975,
+          "win_if_pass": 0.7384225944375176,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.6984310942368975,
+          "win_if_pass": 0.7384225944375176,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.03859815949794894,
+      "rejection_value": 0.7222845747780866,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.7143362447898,
+          "win_if_pass": 0.6978516618805795,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.7143362447898,
+          "win_if_pass": 0.6978516618805795,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.00748864369300933,
+      "rejection_value": 0.7266765152767152,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.9926083445583116,
+          "approval": 0.6622808163996459,
+          "win_if_pass": 0.6975984282899218,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.007391655441688424,
+          "approval": 0.7575942466453807,
+          "win_if_pass": 0.7275582516609514,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.007488643693009332,
+      "rejection_value": 0.7266765152767152,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.007391655441688424,
+          "approval": 0.7575942466453806,
+          "win_if_pass": 0.7275582516609514,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9926083445583116,
+          "approval": 0.6622808163996459,
+          "win_if_pass": 0.6975984282899218,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "conditional_weight": 0.0014529134313730281,
+      "rejection_value": 0.7368146581543435,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.762093391808837,
+          "win_if_pass": 0.7222774969909198,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.7620933918088371,
+          "win_if_pass": 0.7222774969909198,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.3473834354815406,
+      "rejection_value": 0.7222845747780866,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.7143362447898,
+          "win_if_pass": 0.6978516618805795,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.7143362447898,
+          "win_if_pass": 0.6978516618805795,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.067397793237084,
+      "rejection_value": 0.7266765152767153,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.9926083445583116,
+          "approval": 0.6622808163996456,
+          "win_if_pass": 0.6975984282899219,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.007391655441688426,
+          "approval": 0.7575942466453808,
+          "win_if_pass": 0.7275582516609514,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.06739779323708402,
+      "rejection_value": 0.7266765152767153,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.007391655441688423,
+          "approval": 0.7575942466453806,
+          "win_if_pass": 0.7275582516609516,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9926083445583116,
+          "approval": 0.6622808163996456,
+          "win_if_pass": 0.6975984282899219,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.005702699146413325,
+      "rejection_value": 0.724775640874638,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.6877550428236356,
+          "win_if_pass": 0.6981680061109297,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.6877550428236356,
+          "win_if_pass": 0.6981680061109297,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.0011064123924921126,
+      "rejection_value": 0.728189187275197,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.9919206824207928,
+          "approval": 0.647111354184418,
+          "win_if_pass": 0.6978519214690302,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.008079317579207178,
+          "approval": 0.7263055632153579,
+          "win_if_pass": 0.733537202683277,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.0011064123924921126,
+      "rejection_value": 0.728189187275197,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.008079317579207176,
+          "approval": 0.7263055632153579,
+          "win_if_pass": 0.733537202683277,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9919206824207928,
+          "approval": 0.647111354184418,
+          "win_if_pass": 0.6978519214690302,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "conditional_weight": 0.00021466122459397853,
+      "rejection_value": 0.7404310876617337,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.769473424199701,
+          "win_if_pass": 0.7275634269141027,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.769473424199701,
+          "win_if_pass": 0.7275634269141028,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.051324292317719934,
+      "rejection_value": 0.724775640874638,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.6877550428236359,
+          "win_if_pass": 0.6981680061109297,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.687755042823636,
+          "win_if_pass": 0.6981680061109297,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.009957711532429013,
+      "rejection_value": 0.728189187275197,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.9919206824207928,
+          "approval": 0.647111354184418,
+          "win_if_pass": 0.6978519214690302,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.008079317579207176,
+          "approval": 0.7263055632153579,
+          "win_if_pass": 0.7335372026832772,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.009957711532429017,
+      "rejection_value": 0.728189187275197,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.008079317579207174,
+          "approval": 0.7263055632153581,
+          "win_if_pass": 0.7335372026832772,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9919206824207928,
+          "approval": 0.647111354184418,
+          "win_if_pass": 0.6978519214690302,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.01225021308526598,
+      "rejection_value": 0.7269786415304906,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.6582154956028775,
+          "win_if_pass": 0.6976906827126352,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.6582154956028775,
+          "win_if_pass": 0.6976906827126352,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "conditional_weight": 0.0023767320036042726,
+      "rejection_value": 0.7284503901374388,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.9936224835704008,
+          "approval": 0.6405644574657514,
+          "win_if_pass": 0.697494842591039,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.006377516429599227,
+          "approval": 0.7059917253610272,
+          "win_if_pass": 0.724256569402313,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "conditional_weight": 0.002376732003604273,
+      "rejection_value": 0.7284503901374388,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.006377516429599226,
+          "approval": 0.7059917253610272,
+          "win_if_pass": 0.724256569402313,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.9936224835704008,
+          "approval": 0.6405644574657514,
+          "win_if_pass": 0.697494842591039,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    },
+    {
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "conditional_weight": 0.11025191776739383,
+      "rejection_value": 0.7269786415304906,
+      "tickets": [
+        {
+          "chancellor": 4,
+          "nomination_probability": 0.5,
+          "approval": 0.6582154956028776,
+          "win_if_pass": 0.6976906827126352,
+          "win_if_reject": 0.7833819836378098
+        },
+        {
+          "chancellor": 5,
+          "nomination_probability": 0.5,
+          "approval": 0.6582154956028776,
+          "win_if_pass": 0.6976906827126352,
+          "win_if_reject": 0.7833819836378098
+        }
+      ]
+    }
+  ],
+  "tickets": {
+    "4": {
+      "nomination_probability": 0.5,
+      "approval_given_nomination": 0.6916034047086956
+    },
+    "5": {
+      "nomination_probability": 0.5,
+      "approval_given_nomination": 0.6916034047086956
+    }
+  },
+  "learning_scope": "One failed reveal and subsequent nomination; no recursive future ballot learning"
+}

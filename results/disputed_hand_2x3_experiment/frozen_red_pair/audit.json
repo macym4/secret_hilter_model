@@ -1,0 +1,18 @@
+{
+  "trials_verified": 128,
+  "paired_decks_match": true,
+  "deck_counts_9R5B": true,
+  "sustained_silence_verified": true,
+  "command_hashes_verified": true,
+  "frozen_source_hashes_verified": true,
+  "common_post_daniel_beliefs_across_sensitivity": true,
+  "configuration_differences": [
+    [
+      "agents",
+      "SILENCE_SUSPICION_INCREMENT",
+      0.2,
+      0.0
+    ]
+  ],
+  "ballot_learning_guard_active": true
+}

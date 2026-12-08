@@ -1,0 +1,50 @@
+{
+  "outcome_cards": true,
+  "all_red_cover_threshold": 0.4,
+  "card_forecast_temperature": 0.1,
+  "veto_consent_estimate": 0.75,
+  "contextual_silence": true,
+  "election_forecast_depth": 1,
+  "information_bonus": 0.005,
+  "exposure_model": true,
+  "silence_suspicion_increment": 0.0,
+  "association_odds": 3.0,
+  "office_access_weight": 0.8,
+  "team_association_weight": 0.6,
+  "future_alignment_probability": 0.5,
+  "early_no_threshold": 0.7,
+  "late_hitler_risk": 0.0,
+  "testing_horizon": 2,
+  "untested_bonus": 100.0,
+  "hitler_nomination_weight": 100.0,
+  "nomination_cover_weight": 2.0,
+  "late_hitler_bonus": 2.5,
+  "force_blue_lead": 2,
+  "force_red_lead": 2,
+  "test_red_max": 1,
+  "test_red_exact": 2,
+  "test_blue_min": 3,
+  "urgent_red": 5,
+  "urgent_blue": 4,
+  "red_choices": {
+    "H": [
+      0.15,
+      0.4
+    ],
+    "F": [
+      0.65,
+      0.85
+    ]
+  },
+  "fascist_yes_blue_threat": 0.15,
+  "fascist_yes_no_ally": 0.55,
+  "known_teammate_threshold": 0.999999,
+  "comparison_tolerance": 1e-10,
+  "veto_depth": 3,
+  "veto_candidates": 3,
+  "veto_vote_noise": 0.1,
+  "forecast_hitler_bonus": 6.0,
+  "recommendation_max_bonus": 0.35,
+  "investigation_execution_weight": 0.3,
+  "investigation_execution_sensitivity": 5.0
+}
